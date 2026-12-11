@@ -1,0 +1,3076 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html><head>
+<title>Static Call Graph - [..\bin\openblt_stm32f429.axf]</title></head>
+<body><HR>
+<H1>Static Call Graph for image ..\bin\openblt_stm32f429.axf</H1><HR>
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 6240002: Last Updated: Fri Dec 11 18:07:11 2026
+<BR><P>
+<H3>Maximum Stack Usage =        456 bytes + Unknown(Cycles, Untraceable Function Pointers)</H3><H3>
+Call chain for Maximum Stack Depth:</H3>
+main &rArr; BootTask &rArr; ComTask &rArr; UsbReceivePacket &rArr; tud_task_ext &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+<P>
+<H3>
+Mutually Recursive functions
+</H3> <LI><a href="#[1]">NMI_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[1]">NMI_Handler</a><BR>
+ <LI><a href="#[2]">HardFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[2]">HardFault_Handler</a><BR>
+ <LI><a href="#[3]">MemManage_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[3]">MemManage_Handler</a><BR>
+ <LI><a href="#[4]">BusFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[4]">BusFault_Handler</a><BR>
+ <LI><a href="#[5]">UsageFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[5]">UsageFault_Handler</a><BR>
+ <LI><a href="#[6]">SVC_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[6]">SVC_Handler</a><BR>
+ <LI><a href="#[7]">DebugMon_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[7]">DebugMon_Handler</a><BR>
+ <LI><a href="#[8]">PendSV_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[8]">PendSV_Handler</a><BR>
+ <LI><a href="#[1c]">ADC_IRQHandler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[1c]">ADC_IRQHandler</a><BR>
+ <LI><a href="#[7e]">AssertFailure</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[7e]">AssertFailure</a><BR>
+ <LI><a href="#[16b]">reset_core</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[16b]">reset_core</a><BR>
+</UL>
+<P>
+<H3>
+Function Pointers
+</H3><UL>
+ <LI><a href="#[1c]">ADC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4]">BusFault_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[1e]">CAN1_RX0_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[1f]">CAN1_RX1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[20]">CAN1_SCE_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[1d]">CAN1_TX_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4a]">CAN2_RX0_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4b]">CAN2_RX1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4c]">CAN2_SCE_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[49]">CAN2_TX_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[58]">DCMI_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[15]">DMA1_Stream0_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[16]">DMA1_Stream1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[17]">DMA1_Stream2_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[18]">DMA1_Stream3_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[19]">DMA1_Stream4_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[1a]">DMA1_Stream5_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[1b]">DMA1_Stream6_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[39]">DMA1_Stream7_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[63]">DMA2D_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[42]">DMA2_Stream0_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[43]">DMA2_Stream1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[44]">DMA2_Stream2_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[45]">DMA2_Stream3_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[46]">DMA2_Stream4_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4e]">DMA2_Stream5_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4f]">DMA2_Stream6_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[50]">DMA2_Stream7_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[7]">DebugMon_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[47]">ETH_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[71]">ETH_PHY_IO_DeInit</a> from netdev.o(.text.ETH_PHY_IO_DeInit) referenced from netdev.o(.data.lan8742IOCtx)
+ <LI><a href="#[74]">ETH_PHY_IO_GetTick</a> from netdev.o(.text.ETH_PHY_IO_GetTick) referenced from netdev.o(.data.lan8742IOCtx)
+ <LI><a href="#[70]">ETH_PHY_IO_Init</a> from netdev.o(.text.ETH_PHY_IO_Init) referenced from netdev.o(.data.lan8742IOCtx)
+ <LI><a href="#[73]">ETH_PHY_IO_ReadReg</a> from netdev.o(.text.ETH_PHY_IO_ReadReg) referenced from netdev.o(.data.lan8742IOCtx)
+ <LI><a href="#[72]">ETH_PHY_IO_WriteReg</a> from netdev.o(.text.ETH_PHY_IO_WriteReg) referenced from netdev.o(.data.lan8742IOCtx)
+ <LI><a href="#[48]">ETH_WKUP_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[10]">EXTI0_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[32]">EXTI15_10_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[11]">EXTI1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[12]">EXTI2_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[13]">EXTI3_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[14]">EXTI4_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[21]">EXTI9_5_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[e]">FLASH_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3a]">FMC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5a]">FPU_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[68]">HAL_GPIO_DeInit</a> from stm32f4xx_hal_gpio.o(.text.HAL_GPIO_DeInit) referenced from main.o(.text.HAL_MspDeInit)
+ <LI><a href="#[67]">HAL_GPIO_Init</a> from stm32f4xx_hal_gpio.o(.text.HAL_GPIO_Init) referenced from netdev.o(.text.HAL_ETH_MspInit)
+ <LI><a href="#[67]">HAL_GPIO_Init</a> from stm32f4xx_hal_gpio.o(.text.HAL_GPIO_Init) referenced from main.o(.text.HAL_MspInit)
+ <LI><a href="#[59]">HASH_RNG_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2]">HardFault_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2a]">I2C1_ER_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[29]">I2C1_EV_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2c]">I2C2_ER_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2b]">I2C2_EV_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[53]">I2C3_ER_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[52]">I2C3_EV_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[62]">LTDC_ER_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[61]">LTDC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3]">MemManage_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[1]">NMI_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[4d]">OTG_FS_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[34]">OTG_FS_WKUP_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[55]">OTG_HS_EP1_IN_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[54]">OTG_HS_EP1_OUT_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[57]">OTG_HS_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[56]">OTG_HS_WKUP_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[b]">PVD_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[8]">PendSV_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[f]">RCC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[33]">RTC_Alarm_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[d]">RTC_WKUP_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[0]">Reset_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[60]">SAI1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3b]">SDIO_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2d]">SPI1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2e]">SPI2_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3d]">SPI3_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5d]">SPI4_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5e]">SPI5_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5f]">SPI6_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[6]">SVC_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[9]">SysTick_Handler</a> from main.o(.text.SysTick_Handler) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[65]">SystemInit</a> from system_stm32f4xx.o(.text.SystemInit) referenced from startup_stm32f429xx.o(.text)
+ <LI><a href="#[c]">TAMP_STAMP_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[22]">TIM1_BRK_TIM9_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[25]">TIM1_CC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[24]">TIM1_TRG_COM_TIM11_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[23]">TIM1_UP_TIM10_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[26]">TIM2_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[27]">TIM3_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[28]">TIM4_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3c]">TIM5_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[40]">TIM6_DAC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[41]">TIM7_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[35]">TIM8_BRK_TIM12_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[38]">TIM8_CC_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[37]">TIM8_TRG_COM_TIM14_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[36]">TIM8_UP_TIM13_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3e]">UART4_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[3f]">UART5_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5b]">UART7_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5c]">UART8_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[2f]">USART1_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[30]">USART2_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[31]">USART3_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[51]">USART6_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[5]">UsageFault_Handler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[a]">WWDG_IRQHandler</a> from startup_stm32f429xx.o(.text) referenced from startup_stm32f429xx.o(RESET)
+ <LI><a href="#[66]">__main</a> from entry.o(.ARM.Collect$$$$00000000) referenced from startup_stm32f429xx.o(.text)
+ <LI><a href="#[64]">main</a> from main.o(.text.main) referenced from entry9a.o(.ARM.Collect$$$$0000000B)
+ <LI><a href="#[69]">tud_vendor_control_xfer_cb</a> from usb_descriptors.o(.text.tud_vendor_control_xfer_cb) referenced from usbd.o(.rodata._usbd_driver)
+ <LI><a href="#[69]">tud_vendor_control_xfer_cb</a> from usb_descriptors.o(.text.tud_vendor_control_xfer_cb) referenced from usbd.o(.text.tud_task_ext)
+ <LI><a href="#[6f]">usbd_int_set</a> from usbd.o(.text.usbd_int_set) referenced from usbd.o(.data..L_MergedGlobals)
+ <LI><a href="#[6b]">vendord_deinit</a> from vendor_device.o(.text.vendord_deinit) referenced from usbd.o(.rodata._usbd_driver)
+ <LI><a href="#[6a]">vendord_init</a> from vendor_device.o(.text.vendord_init) referenced from usbd.o(.rodata._usbd_driver)
+ <LI><a href="#[6d]">vendord_open</a> from vendor_device.o(.text.vendord_open) referenced from usbd.o(.rodata._usbd_driver)
+ <LI><a href="#[6c]">vendord_reset</a> from vendor_device.o(.text.vendord_reset) referenced from usbd.o(.rodata._usbd_driver)
+ <LI><a href="#[6e]">vendord_xfer_cb</a> from vendor_device.o(.text.vendord_xfer_cb) referenced from usbd.o(.rodata._usbd_driver)
+</UL>
+<P>
+<H3>
+Global Symbols
+</H3>
+<P><STRONG><a name="[66]"></a>__main</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry.o(.ARM.Collect$$$$00000000))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(.text)
+</UL>
+<P><STRONG><a name="[1b9]"></a>_main_stk</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry2.o(.ARM.Collect$$$$00000001))
+
+<P><STRONG><a name="[75]"></a>_main_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
+<BR><BR>[Calls]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+</UL>
+
+<P><STRONG><a name="[7d]"></a>__main_after_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+</UL>
+
+<P><STRONG><a name="[1ba]"></a>_main_clock</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry7b.o(.ARM.Collect$$$$00000008))
+
+<P><STRONG><a name="[1bb]"></a>_main_cpp_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry8b.o(.ARM.Collect$$$$0000000A))
+
+<P><STRONG><a name="[1bc]"></a>_main_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry9a.o(.ARM.Collect$$$$0000000B))
+
+<P><STRONG><a name="[1bd]"></a>__rt_final_cpp</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry10a.o(.ARM.Collect$$$$0000000D))
+
+<P><STRONG><a name="[1be]"></a>__rt_final_exit</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry11a.o(.ARM.Collect$$$$0000000F))
+
+<P><STRONG><a name="[0]"></a>Reset_Handler</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1]"></a>NMI_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NMI_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NMI_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2]"></a>HardFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HardFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HardFault_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3]"></a>MemManage_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MemManage_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MemManage_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4]"></a>BusFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BusFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BusFault_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5]"></a>UsageFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsageFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsageFault_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[6]"></a>SVC_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SVC_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SVC_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[7]"></a>DebugMon_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DebugMon_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DebugMon_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[8]"></a>PendSV_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PendSV_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PendSV_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1c]"></a>ADC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[1c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_IRQHandler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_IRQHandler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1e]"></a>CAN1_RX0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1f]"></a>CAN1_RX1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[20]"></a>CAN1_SCE_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1d]"></a>CAN1_TX_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4a]"></a>CAN2_RX0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4b]"></a>CAN2_RX1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4c]"></a>CAN2_SCE_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[49]"></a>CAN2_TX_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[58]"></a>DCMI_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[15]"></a>DMA1_Stream0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[16]"></a>DMA1_Stream1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[17]"></a>DMA1_Stream2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[18]"></a>DMA1_Stream3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[19]"></a>DMA1_Stream4_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1a]"></a>DMA1_Stream5_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[1b]"></a>DMA1_Stream6_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[39]"></a>DMA1_Stream7_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[63]"></a>DMA2D_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[42]"></a>DMA2_Stream0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[43]"></a>DMA2_Stream1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[44]"></a>DMA2_Stream2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[45]"></a>DMA2_Stream3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[46]"></a>DMA2_Stream4_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4e]"></a>DMA2_Stream5_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4f]"></a>DMA2_Stream6_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[50]"></a>DMA2_Stream7_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[47]"></a>ETH_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[48]"></a>ETH_WKUP_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[10]"></a>EXTI0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[32]"></a>EXTI15_10_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[11]"></a>EXTI1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[12]"></a>EXTI2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[13]"></a>EXTI3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[14]"></a>EXTI4_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[21]"></a>EXTI9_5_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[e]"></a>FLASH_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3a]"></a>FMC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5a]"></a>FPU_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[59]"></a>HASH_RNG_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2a]"></a>I2C1_ER_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[29]"></a>I2C1_EV_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2c]"></a>I2C2_ER_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2b]"></a>I2C2_EV_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[53]"></a>I2C3_ER_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[52]"></a>I2C3_EV_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[62]"></a>LTDC_ER_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[61]"></a>LTDC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[4d]"></a>OTG_FS_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[34]"></a>OTG_FS_WKUP_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[55]"></a>OTG_HS_EP1_IN_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[54]"></a>OTG_HS_EP1_OUT_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[57]"></a>OTG_HS_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[56]"></a>OTG_HS_WKUP_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[b]"></a>PVD_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[f]"></a>RCC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[33]"></a>RTC_Alarm_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[d]"></a>RTC_WKUP_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[60]"></a>SAI1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3b]"></a>SDIO_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2d]"></a>SPI1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2e]"></a>SPI2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3d]"></a>SPI3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5d]"></a>SPI4_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5e]"></a>SPI5_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5f]"></a>SPI6_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[c]"></a>TAMP_STAMP_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[22]"></a>TIM1_BRK_TIM9_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[25]"></a>TIM1_CC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[24]"></a>TIM1_TRG_COM_TIM11_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[23]"></a>TIM1_UP_TIM10_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[26]"></a>TIM2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[27]"></a>TIM3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[28]"></a>TIM4_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3c]"></a>TIM5_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[40]"></a>TIM6_DAC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[41]"></a>TIM7_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[35]"></a>TIM8_BRK_TIM12_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[38]"></a>TIM8_CC_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[37]"></a>TIM8_TRG_COM_TIM14_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[36]"></a>TIM8_UP_TIM13_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3e]"></a>UART4_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[3f]"></a>UART5_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5b]"></a>UART7_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[5c]"></a>UART8_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[2f]"></a>USART1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[30]"></a>USART2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[31]"></a>USART3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[51]"></a>USART6_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[a]"></a>WWDG_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_stm32f429xx.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[77]"></a>__aeabi_uldivmod</STRONG> (Thumb, 98 bytes, Stack size 40 bytes, uldiv.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsr
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsl
+</UL>
+<BR>[Called By]<UL><LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_GetSysClockFreq
+<LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LL_USART_Init
+</UL>
+
+<P><STRONG><a name="[13d]"></a>__aeabi_memcpy</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, memcpya.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_send
+<LI><a href="#[119]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_send
+<LI><a href="#[114]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_read
+<LI><a href="#[148]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;data_stage_xact
+<LI><a href="#[197]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_xfer_cb
+<LI><a href="#[157]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write
+<LI><a href="#[13e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_ff_push_const_addr
+<LI><a href="#[143]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_write_n
+<LI><a href="#[13c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_ff_pull_const_addr
+<LI><a href="#[140]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_peek_n
+<LI><a href="#[13f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_peek
+<LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+<LI><a href="#[147]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;create_msg
+</UL>
+
+<P><STRONG><a name="[1bf]"></a>__aeabi_memcpy4</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memcpya.o(.text), UNUSED)
+
+<P><STRONG><a name="[1c0]"></a>__aeabi_memcpy8</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memcpya.o(.text), UNUSED)
+
+<P><STRONG><a name="[7b]"></a>__aeabi_memset</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_memset$wrapper
+<LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr
+</UL>
+
+<P><STRONG><a name="[146]"></a>__aeabi_memset4</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[145]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;configuration_reset
+</UL>
+
+<P><STRONG><a name="[1c1]"></a>__aeabi_memset8</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text), UNUSED)
+
+<P><STRONG><a name="[7a]"></a>__aeabi_memclr</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[147]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;create_msg
+</UL>
+
+<P><STRONG><a name="[de]"></a>__aeabi_memclr4</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_MspInit
+<LI><a href="#[119]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_send
+<LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+<LI><a href="#[145]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;configuration_reset
+<LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_init
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+<LI><a href="#[131]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_rhport_init
+</UL>
+
+<P><STRONG><a name="[1aa]"></a>__aeabi_memclr8</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[1a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_reset
+</UL>
+
+<P><STRONG><a name="[7c]"></a>_memset$wrapper</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, memseta.o(.text), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memset
+</UL>
+
+<P><STRONG><a name="[18a]"></a>strlen</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, strlen.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[189]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_string_cb
+</UL>
+
+<P><STRONG><a name="[176]"></a>memcmp</STRONG> (Thumb, 26 bytes, Stack size 12 bytes, memcmp.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = memcmp
+</UL>
+<BR>[Called By]<UL><LI><a href="#[167]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;parse_msg
+</UL>
+
+<P><STRONG><a name="[79]"></a>__aeabi_llsl</STRONG> (Thumb, 30 bytes, Stack size 0 bytes, llshl.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uldivmod
+</UL>
+
+<P><STRONG><a name="[1c2]"></a>_ll_shift_l</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, llshl.o(.text), UNUSED)
+
+<P><STRONG><a name="[78]"></a>__aeabi_llsr</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, llushr.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uldivmod
+</UL>
+
+<P><STRONG><a name="[1c3]"></a>_ll_ushift_r</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, llushr.o(.text), UNUSED)
+
+<P><STRONG><a name="[76]"></a>__scatterload</STRONG> (Thumb, 38 bytes, Stack size 0 bytes, init.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__main_after_scatterload
+</UL>
+<BR>[Called By]<UL><LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_main_scatterload
+</UL>
+
+<P><STRONG><a name="[1c4]"></a>__scatterload_rt2</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, init.o(.text), UNUSED)
+
+<P><STRONG><a name="[7e]"></a>AssertFailure</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, asserts.o(.text.AssertFailure))
+<BR><BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbTransmitPacket
+<LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitPacket
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanInit
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+</UL>
+
+<P><STRONG><a name="[80]"></a>BackDoorCheck</STRONG> (Thumb, 60 bytes, Stack size 8 bytes, backdoor.o(.text.BackDoorCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 108<LI>Call Chain = BackDoorCheck &rArr; CpuStartUserProgram &rArr; HAL_DeInit &rArr; HAL_MspDeInit &rArr; HAL_RCC_DeInit &rArr; HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComIsConnected
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorInit
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootTask
+</UL>
+
+<P><STRONG><a name="[112]"></a>BackDoorGetExtension</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, backdoor.o(.text.BackDoorGetExtension))
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+<LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbInit
+</UL>
+
+<P><STRONG><a name="[84]"></a>BackDoorInit</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, backdoor.o(.text.BackDoorInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 116<LI>Call Chain = BackDoorInit &rArr; BackDoorCheck &rArr; CpuStartUserProgram &rArr; HAL_DeInit &rArr; HAL_MspDeInit &rArr; HAL_RCC_DeInit &rArr; HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorCheck
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorRestartTimer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+</UL>
+
+<P><STRONG><a name="[85]"></a>BackDoorRestartTimer</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, backdoor.o(.text.BackDoorRestartTimer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = BackDoorRestartTimer &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorInit
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComDeferredInit
+</UL>
+
+<P><STRONG><a name="[113]"></a>BackDoorSetExtension</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, backdoor.o(.text.BackDoorSetExtension))
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+<LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbInit
+</UL>
+
+<P><STRONG><a name="[86]"></a>BootInit</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, boot.o(.text.BootInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 144<LI>Call Chain = BootInit &rArr; ComInit &rArr; Rs232Init &rArr; LL_USART_Init &rArr; __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComInit
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmInit
+<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerInit
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopInit
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuInit
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[8c]"></a>BootTask</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, boot.o(.text.BootTask))
+<BR><BR>[Stack]<UL><LI>Max Depth = 376<LI>Call Chain = BootTask &rArr; ComTask &rArr; UsbReceivePacket &rArr; tud_task_ext &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerUpdate
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorCheck
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[8f]"></a>CanInit</STRONG> (Thumb, 204 bytes, Stack size 64 bytes, can.o(.text.CanInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = CanInit &rArr; HAL_CAN_Start &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Start
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_ConfigFilter
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Init
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LL_RCC_GetSystemClocksFreq
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComInit
+</UL>
+
+<P><STRONG><a name="[94]"></a>CanReceivePacket</STRONG> (Thumb, 52 bytes, Stack size 48 bytes, can.o(.text.CanReceivePacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = CanReceivePacket &rArr; HAL_CAN_GetRxMessage
+</UL>
+<BR>[Calls]<UL><LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_GetRxMessage
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+</UL>
+
+<P><STRONG><a name="[96]"></a>CanTransmitPacket</STRONG> (Thumb, 68 bytes, Stack size 48 bytes, can.o(.text.CanTransmitPacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = CanTransmitPacket &rArr; HAL_CAN_AddTxMessage
+</UL>
+<BR>[Calls]<UL><LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_IsTxMessagePending
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_AddTxMessage
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+</UL>
+
+<P><STRONG><a name="[99]"></a>ComDeferredInit</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, com.o(.text.ComDeferredInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = ComDeferredInit &rArr; BackDoorRestartTimer &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetDeferredInit
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorRestartTimer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[9b]"></a>ComFree</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, com.o(.text.ComFree))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = ComFree &rArr; UsbFree &rArr; tud_disconnect
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbFree
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTimeoutReset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[139]"></a>ComGetActiveInterfaceMaxRxLen</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, com.o(.text.ComGetActiveInterfaceMaxRxLen))
+<BR><BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[13a]"></a>ComGetActiveInterfaceMaxTxLen</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, com.o(.text.ComGetActiveInterfaceMaxTxLen))
+<BR><BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[8b]"></a>ComInit</STRONG> (Thumb, 44 bytes, Stack size 16 bytes, com.o(.text.ComInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 136<LI>Call Chain = ComInit &rArr; Rs232Init &rArr; LL_USART_Init &rArr; __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbInit
+<LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232Init
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanInit
+<LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpInit
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTimeoutReset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+</UL>
+
+<P><STRONG><a name="[81]"></a>ComIsConnected</STRONG> (Thumb, 14 bytes, Stack size 8 bytes, com.o(.text.ComIsConnected))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = ComIsConnected
+</UL>
+<BR>[Calls]<UL><LI><a href="#[a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpIsConnected
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorCheck
+</UL>
+
+<P><STRONG><a name="[8e]"></a>ComTask</STRONG> (Thumb, 192 bytes, Stack size 16 bytes, com.o(.text.ComTask))
+<BR><BR>[Stack]<UL><LI>Max Depth = 368<LI>Call Chain = ComTask &rArr; UsbReceivePacket &rArr; tud_task_ext &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+<LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceivePacket
+<LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232ReceivePacket
+<LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+<LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanReceivePacket
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTimeoutReset
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComIsConnected
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootTask
+</UL>
+
+<P><STRONG><a name="[a7]"></a>ComTransmitPacket</STRONG> (Thumb, 76 bytes, Stack size 16 bytes, com.o(.text.ComTransmitPacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 288<LI>Call Chain = ComTransmitPacket &rArr; UsbTransmitPacket &rArr; tud_vendor_n_write &rArr; tu_edpt_stream_write &rArr; tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ab]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketTransmitted
+<LI><a href="#[aa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetTransmitPacket
+<LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbTransmitPacket
+<LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitPacket
+<LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanTransmitPacket
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTimeoutReset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[88]"></a>CopInit</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, cop.o(.text.CopInit))
+<BR><BR>[Called By]<UL><LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+</UL>
+
+<P><STRONG><a name="[ac]"></a>CopInitHook</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, hooks.o(.text.CopInitHook), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[ad]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LedBlinkInit
+</UL>
+
+<P><STRONG><a name="[7f]"></a>CopService</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, cop.o(.text.CopService))
+<BR><BR>[Called By]<UL><LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitPacket
+<LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanTransmitPacket
+<LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootTask
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitByte
+<LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+<LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashEmptyCheck
+<LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashAddToBlock
+<LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashGetSector
+<LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuMemCopy
+<LI><a href="#[b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuMemSet
+</UL>
+
+<P><STRONG><a name="[ae]"></a>CopServiceHook</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, hooks.o(.text.CopServiceHook), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LedBlinkTask
+</UL>
+
+<P><STRONG><a name="[87]"></a>CpuInit</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, cpu.o(.text.CpuInit))
+<BR><BR>[Called By]<UL><LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+</UL>
+
+<P><STRONG><a name="[1c5]"></a>CpuIrqDisable</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, cpu_comp.o(.text.CpuIrqDisable), UNUSED)
+
+<P><STRONG><a name="[b7]"></a>CpuIrqEnable</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, cpu_comp.o(.text.CpuIrqEnable))
+<BR><BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[b0]"></a>CpuMemCopy</STRONG> (Thumb, 30 bytes, Stack size 16 bytes, cpu.o(.text.CpuMemCopy))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = CpuMemCopy
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceivePacket
+<LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232ReceivePacket
+<LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashInitBlock
+</UL>
+
+<P><STRONG><a name="[b1]"></a>CpuMemSet</STRONG> (Thumb, 26 bytes, Stack size 16 bytes, cpu.o(.text.CpuMemSet))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = CpuMemSet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[83]"></a>CpuStartUserProgram</STRONG> (Thumb, 60 bytes, Stack size 8 bytes, cpu.o(.text.CpuStartUserProgram))
+<BR><BR>[Stack]<UL><LI>Max Depth = 100<LI>Call Chain = CpuStartUserProgram &rArr; HAL_DeInit &rArr; HAL_MspDeInit &rArr; HAL_RCC_DeInit &rArr; HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_DeInit
+<LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComFree
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComDeferredInit
+<LI><a href="#[b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuUserProgramStartHook
+<LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuIrqEnable
+<LI><a href="#[b6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmGetUserProgBaseAddress
+<LI><a href="#[b5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerReset
+<LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmVerifyChecksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorCheck
+</UL>
+
+<P><STRONG><a name="[b3]"></a>CpuUserProgramStartHook</STRONG> (Thumb, 28 bytes, Stack size 8 bytes, hooks.o(.text.CpuUserProgramStartHook))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = CpuUserProgramStartHook
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_ReadPin
+<LI><a href="#[b9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LedBlinkExit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[ee]"></a>FLASH_Erase_Sector</STRONG> (Thumb, 68 bytes, Stack size 0 bytes, stm32f4xx_hal_flash_ex.o(.text.FLASH_Erase_Sector))
+<BR><BR>[Called By]<UL><LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASHEx_Erase
+</UL>
+
+<P><STRONG><a name="[ef]"></a>FLASH_FlushCaches</STRONG> (Thumb, 80 bytes, Stack size 0 bytes, stm32f4xx_hal_flash_ex.o(.text.FLASH_FlushCaches))
+<BR><BR>[Called By]<UL><LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASHEx_Erase
+</UL>
+
+<P><STRONG><a name="[c4]"></a>FLASH_WaitForLastOperation</STRONG> (Thumb, 76 bytes, Stack size 24 bytes, stm32f4xx_hal_flash.o(.text.FLASH_WaitForLastOperation))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_SetErrorCode
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Program
+</UL>
+
+<P><STRONG><a name="[ca]"></a>FlashDone</STRONG> (Thumb, 44 bytes, Stack size 8 bytes, flash.o(.text.FlashDone))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = FlashDone &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+</UL>
+<BR>[Called By]<UL><LI><a href="#[11b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmDone
+</UL>
+
+<P><STRONG><a name="[cd]"></a>FlashErase</STRONG> (Thumb, 208 bytes, Stack size 64 bytes, flash.o(.text.FlashErase))
+<BR><BR>[Stack]<UL><LI>Max Depth = 128<LI>Call Chain = FlashErase &rArr; HAL_FLASHEx_Erase &rArr; OUTLINED_FUNCTION_0 &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASHEx_Erase
+<LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Lock
+<LI><a href="#[cf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Unlock
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashEmptyCheck
+<LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashGetSector
+</UL>
+<BR>[Called By]<UL><LI><a href="#[11c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmErase
+</UL>
+
+<P><STRONG><a name="[11d]"></a>FlashGetUserProgBaseAddress</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, flash.o(.text.FlashGetUserProgBaseAddress))
+<BR><BR>[Called By]<UL><LI><a href="#[b6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmGetUserProgBaseAddress
+</UL>
+
+<P><STRONG><a name="[11e]"></a>FlashInit</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, flash.o(.text.FlashInit))
+<BR><BR>[Called By]<UL><LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmInit
+</UL>
+
+<P><STRONG><a name="[11f]"></a>FlashVerifyChecksum</STRONG> (Thumb, 36 bytes, Stack size 20 bytes, flash.o(.text.FlashVerifyChecksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = FlashVerifyChecksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmVerifyChecksum
+</UL>
+
+<P><STRONG><a name="[d2]"></a>FlashWrite</STRONG> (Thumb, 72 bytes, Stack size 24 bytes, flash.o(.text.FlashWrite))
+<BR><BR>[Stack]<UL><LI>Max Depth = 152<LI>Call Chain = FlashWrite &rArr; FlashAddToBlock &rArr; FlashSwitchBlock &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashAddToBlock
+<LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashGetSector
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteChecksum
+<LI><a href="#[120]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmWrite
+</UL>
+
+<P><STRONG><a name="[d4]"></a>FlashWriteChecksum</STRONG> (Thumb, 48 bytes, Stack size 24 bytes, flash.o(.text.FlashWriteChecksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 176<LI>Call Chain = FlashWriteChecksum &rArr; FlashWrite &rArr; FlashAddToBlock &rArr; FlashSwitchBlock &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWrite
+</UL>
+<BR>[Called By]<UL><LI><a href="#[11b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmDone
+</UL>
+
+<P><STRONG><a name="[97]"></a>HAL_CAN_AddTxMessage</STRONG> (Thumb, 132 bytes, Stack size 16 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_AddTxMessage))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = HAL_CAN_AddTxMessage
+</UL>
+<BR>[Called By]<UL><LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanTransmitPacket
+</UL>
+
+<P><STRONG><a name="[92]"></a>HAL_CAN_ConfigFilter</STRONG> (Thumb, 192 bytes, Stack size 20 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_ConfigFilter))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = HAL_CAN_ConfigFilter
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_3
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanInit
+</UL>
+
+<P><STRONG><a name="[95]"></a>HAL_CAN_GetRxMessage</STRONG> (Thumb, 204 bytes, Stack size 16 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_GetRxMessage))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = HAL_CAN_GetRxMessage
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[d6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_2
+</UL>
+<BR>[Called By]<UL><LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanReceivePacket
+</UL>
+
+<P><STRONG><a name="[91]"></a>HAL_CAN_Init</STRONG> (Thumb, 216 bytes, Stack size 16 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HAL_CAN_Init &rArr; OUTLINED_FUNCTION_1 &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_MspInit
+<LI><a href="#[d9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanInit
+</UL>
+
+<P><STRONG><a name="[98]"></a>HAL_CAN_IsTxMessagePending</STRONG> (Thumb, 30 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_IsTxMessagePending))
+<BR><BR>[Called By]<UL><LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanTransmitPacket
+</UL>
+
+<P><STRONG><a name="[d8]"></a>HAL_CAN_MspInit</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_MspInit))
+<BR><BR>[Called By]<UL><LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Init
+</UL>
+
+<P><STRONG><a name="[93]"></a>HAL_CAN_Start</STRONG> (Thumb, 72 bytes, Stack size 16 bytes, stm32f4xx_hal_can.o(.text.HAL_CAN_Start))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HAL_CAN_Start &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[da]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_4
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanInit
+</UL>
+
+<P><STRONG><a name="[b4]"></a>HAL_DeInit</STRONG> (Thumb, 44 bytes, Stack size 8 bytes, stm32f4xx_hal.o(.text.HAL_DeInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 92<LI>Call Chain = HAL_DeInit &rArr; HAL_MspDeInit &rArr; HAL_RCC_DeInit &rArr; HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[db]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspDeInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[c1]"></a>HAL_Delay</STRONG> (Thumb, 32 bytes, Stack size 16 bytes, stm32f4xx_hal.o(.text.HAL_Delay), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[bb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_SetMACConfig
+</UL>
+
+<P><STRONG><a name="[175]"></a>HAL_ETH_GetMACConfig</STRONG> (Thumb, 174 bytes, Stack size 0 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_GetMACConfig), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[dc]"></a>HAL_ETH_Init</STRONG> (Thumb, 456 bytes, Stack size 240 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_Init), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_SetDMAConfig
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_SetMACConfig
+<LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_MspInit
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[dd]"></a>HAL_ETH_MspInit</STRONG> (Thumb, 232 bytes, Stack size 56 bytes, netdev.o(.text.HAL_ETH_MspInit), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Init
+</UL>
+
+<P><STRONG><a name="[e1]"></a>HAL_ETH_ReadData</STRONG> (Thumb, 280 bytes, Stack size 56 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_ReadData))
+<BR><BR>[Stack]<UL><LI>Max Depth = 112<LI>Call Chain = HAL_ETH_ReadData &rArr; ETH_UpdateDescriptor &rArr; HAL_ETH_RxAllocateCallback
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_UpdateDescriptor
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_RxLinkCallback
+</UL>
+<BR>[Called By]<UL><LI><a href="#[114]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_read
+</UL>
+
+<P><STRONG><a name="[bd]"></a>HAL_ETH_ReadPHYRegister</STRONG> (Thumb, 86 bytes, Stack size 24 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_ReadPHYRegister))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = HAL_ETH_ReadPHYRegister &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[73]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_PHY_IO_ReadReg
+</UL>
+
+<P><STRONG><a name="[c3]"></a>HAL_ETH_RxAllocateCallback</STRONG> (Thumb, 48 bytes, Stack size 16 bytes, netdev.o(.text.HAL_ETH_RxAllocateCallback))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = HAL_ETH_RxAllocateCallback
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_UpdateDescriptor
+</UL>
+
+<P><STRONG><a name="[e2]"></a>HAL_ETH_RxLinkCallback</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, netdev.o(.text.HAL_ETH_RxLinkCallback))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = HAL_ETH_RxLinkCallback
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_ReadData
+</UL>
+
+<P><STRONG><a name="[e3]"></a>HAL_ETH_SetMACConfig</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_SetMACConfig), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_SetMACConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[bc]"></a>HAL_ETH_SetMDIOClockRange</STRONG> (Thumb, 68 bytes, Stack size 16 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_SetMDIOClockRange))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = HAL_ETH_SetMDIOClockRange
+</UL>
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_GetHCLKFreq
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_PHY_IO_Init
+</UL>
+
+<P><STRONG><a name="[e5]"></a>HAL_ETH_Start</STRONG> (Thumb, 76 bytes, Stack size 16 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_Start), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[e9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_3
+<LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_2
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[ea]"></a>HAL_ETH_Transmit</STRONG> (Thumb, 190 bytes, Stack size 32 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_Transmit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = HAL_ETH_Transmit &rArr; ETH_Prepare_Tx_Descriptors
+</UL>
+<BR>[Calls]<UL><LI><a href="#[eb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_Prepare_Tx_Descriptors
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[119]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_send
+</UL>
+
+<P><STRONG><a name="[be]"></a>HAL_ETH_WritePHYRegister</STRONG> (Thumb, 72 bytes, Stack size 24 bytes, stm32f4xx_hal_eth.o(.text.HAL_ETH_WritePHYRegister))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = HAL_ETH_WritePHYRegister &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_PHY_IO_WriteReg
+</UL>
+
+<P><STRONG><a name="[d0]"></a>HAL_FLASHEx_Erase</STRONG> (Thumb, 148 bytes, Stack size 32 bytes, stm32f4xx_hal_flash_ex.o(.text.HAL_FLASHEx_Erase))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = HAL_FLASHEx_Erase &rArr; OUTLINED_FUNCTION_0 &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_MassErase
+<LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[ef]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_FlushCaches
+<LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_Erase_Sector
+</UL>
+<BR>[Called By]<UL><LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+</UL>
+
+<P><STRONG><a name="[d1]"></a>HAL_FLASH_Lock</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, stm32f4xx_hal_flash.o(.text.HAL_FLASH_Lock))
+<BR><BR>[Called By]<UL><LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+<LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+</UL>
+
+<P><STRONG><a name="[d3]"></a>HAL_FLASH_Program</STRONG> (Thumb, 124 bytes, Stack size 24 bytes, stm32f4xx_hal_flash.o(.text.HAL_FLASH_Program))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_WaitForLastOperation
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_Program_DoubleWord
+<LI><a href="#[f2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_Program_Word
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_Program_HalfWord
+<LI><a href="#[f0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_Program_Byte
+</UL>
+<BR>[Called By]<UL><LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+</UL>
+
+<P><STRONG><a name="[cf]"></a>HAL_FLASH_Unlock</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, stm32f4xx_hal_flash.o(.text.HAL_FLASH_Unlock))
+<BR><BR>[Called By]<UL><LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+<LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+</UL>
+
+<P><STRONG><a name="[68]"></a>HAL_GPIO_DeInit</STRONG> (Thumb, 228 bytes, Stack size 44 bytes, stm32f4xx_hal_gpio.o(.text.HAL_GPIO_DeInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 44<LI>Call Chain = HAL_GPIO_DeInit
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> main.o(.text.HAL_MspDeInit)
+</UL>
+<P><STRONG><a name="[67]"></a>HAL_GPIO_Init</STRONG> (Thumb, 384 bytes, Stack size 48 bytes, stm32f4xx_hal_gpio.o(.text.HAL_GPIO_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = HAL_GPIO_Init
+</UL>
+<BR>[Address Reference Count : 2]<UL><LI> netdev.o(.text.HAL_ETH_MspInit)
+<LI> main.o(.text.HAL_MspInit)
+</UL>
+<P><STRONG><a name="[b8]"></a>HAL_GPIO_ReadPin</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_gpio.o(.text.HAL_GPIO_ReadPin))
+<BR><BR>[Called By]<UL><LI><a href="#[b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuUserProgramStartHook
+</UL>
+
+<P><STRONG><a name="[fb]"></a>HAL_GPIO_WritePin</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_gpio.o(.text.HAL_GPIO_WritePin))
+<BR><BR>[Called By]<UL><LI><a href="#[db]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspDeInit
+<LI><a href="#[f7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspInit
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LedBlinkTask
+<LI><a href="#[b9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LedBlinkExit
+</UL>
+
+<P><STRONG><a name="[c5]"></a>HAL_GetTick</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, timer.o(.text.HAL_GetTick))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[101]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_ClockConfig
+<LI><a href="#[102]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_OscConfig
+<LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_WaitForLastOperation
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_WritePHYRegister
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_ReadPHYRegister
+<LI><a href="#[ea]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Transmit
+<LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Init
+<LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Start
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Init
+<LI><a href="#[d9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+<LI><a href="#[c1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Delay
+<LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_DeInit
+</UL>
+
+<P><STRONG><a name="[f4]"></a>HAL_Init</STRONG> (Thumb, 48 bytes, Stack size 8 bytes, stm32f4xx_hal.o(.text.HAL_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = HAL_Init &rArr; HAL_MspInit
+</UL>
+<BR>[Calls]<UL><LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_InitTick
+<LI><a href="#[f5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_NVIC_SetPriorityGrouping
+<LI><a href="#[f7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[f6]"></a>HAL_InitTick</STRONG> (Thumb, 56 bytes, Stack size 16 bytes, stm32f4xx_hal.o(.text.HAL_InitTick))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[f9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_NVIC_SetPriority
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SYSTICK_Config
+</UL>
+<BR>[Called By]<UL><LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_ClockConfig
+<LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Init
+<LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_DeInit
+</UL>
+
+<P><STRONG><a name="[db]"></a>HAL_MspDeInit</STRONG> (Thumb, 168 bytes, Stack size 24 bytes, main.o(.text.HAL_MspDeInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 84<LI>Call Chain = HAL_MspDeInit &rArr; HAL_RCC_DeInit &rArr; HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[fb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
+<LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_DeInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_DeInit
+</UL>
+
+<P><STRONG><a name="[f7]"></a>HAL_MspInit</STRONG> (Thumb, 320 bytes, Stack size 64 bytes, main.o(.text.HAL_MspInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = HAL_MspInit
+</UL>
+<BR>[Calls]<UL><LI><a href="#[fb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
+<LI><a href="#[fd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[fc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Init
+</UL>
+
+<P><STRONG><a name="[f9]"></a>HAL_NVIC_SetPriority</STRONG> (Thumb, 72 bytes, Stack size 20 bytes, stm32f4xx_hal_cortex.o(.text.HAL_NVIC_SetPriority))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = HAL_NVIC_SetPriority
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_InitTick
+</UL>
+
+<P><STRONG><a name="[f5]"></a>HAL_NVIC_SetPriorityGrouping</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, stm32f4xx_hal_cortex.o(.text.HAL_NVIC_SetPriorityGrouping))
+<BR><BR>[Called By]<UL><LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Init
+</UL>
+
+<P><STRONG><a name="[12f]"></a>HAL_PCD_MspDeInit</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, stm32f4xx_hal_pcd.o(.text.HAL_PCD_MspDeInit))
+<BR><BR>[Called By]<UL><LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbFree
+</UL>
+
+<P><STRONG><a name="[130]"></a>HAL_PCD_MspInit</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, stm32f4xx_hal_pcd.o(.text.HAL_PCD_MspInit))
+<BR><BR>[Called By]<UL><LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbInit
+</UL>
+
+<P><STRONG><a name="[fe]"></a>HAL_RCC_ClockConfig</STRONG> (Thumb, 268 bytes, Stack size 24 bytes, stm32f4xx_hal_rcc.o(.text.HAL_RCC_ClockConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = HAL_RCC_ClockConfig &rArr; HAL_RCC_GetSysClockFreq &rArr; __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_GetSysClockFreq
+<LI><a href="#[ff]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_InitTick
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[fa]"></a>HAL_RCC_DeInit</STRONG> (Thumb, 304 bytes, Stack size 24 bytes, stm32f4xx_hal_rcc_ex.o(.text.HAL_RCC_DeInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = HAL_RCC_DeInit &rArr; HAL_InitTick &rArr; HAL_NVIC_SetPriority
+</UL>
+<BR>[Calls]<UL><LI><a href="#[101]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_InitTick
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[db]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspDeInit
+</UL>
+
+<P><STRONG><a name="[e4]"></a>HAL_RCC_GetHCLKFreq</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, stm32f4xx_hal_rcc.o(.text.HAL_RCC_GetHCLKFreq))
+<BR><BR>[Called By]<UL><LI><a href="#[bc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_SetMDIOClockRange
+</UL>
+
+<P><STRONG><a name="[100]"></a>HAL_RCC_GetSysClockFreq</STRONG> (Thumb, 84 bytes, Stack size 8 bytes, stm32f4xx_hal_rcc.o(.text.HAL_RCC_GetSysClockFreq))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = HAL_RCC_GetSysClockFreq &rArr; __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uldivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_ClockConfig
+</UL>
+
+<P><STRONG><a name="[102]"></a>HAL_RCC_OscConfig</STRONG> (Thumb, 800 bytes, Stack size 32 bytes, stm32f4xx_hal_rcc.o(.text.HAL_RCC_OscConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = HAL_RCC_OscConfig &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[103]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_2
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[f8]"></a>HAL_SYSTICK_Config</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, stm32f4xx_hal_cortex.o(.text.HAL_SYSTICK_Config))
+<BR><BR>[Called By]<UL><LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_InitTick
+</UL>
+
+<P><STRONG><a name="[104]"></a>LAN8742_GetLinkState</STRONG> (Thumb, 154 bytes, Stack size 16 bytes, lan8742.o(.text.LAN8742_GetLinkState), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[105]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_3
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[174]"></a>LAN8742_Init</STRONG> (Thumb, 210 bytes, Stack size 24 bytes, lan8742.o(.text.LAN8742_Init), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[173]"></a>LAN8742_RegisterBusIO</STRONG> (Thumb, 46 bytes, Stack size 8 bytes, lan8742.o(.text.LAN8742_RegisterBusIO), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+</UL>
+
+<P><STRONG><a name="[90]"></a>LL_RCC_GetSystemClocksFreq</STRONG> (Thumb, 56 bytes, Stack size 8 bytes, stm32f4xx_ll_rcc.o(.text.LL_RCC_GetSystemClocksFreq))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = LL_RCC_GetSystemClocksFreq
+</UL>
+<BR>[Calls]<UL><LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_GetSystemClockFreq
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanInit
+<LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LL_USART_Init
+</UL>
+
+<P><STRONG><a name="[107]"></a>LL_USART_Init</STRONG> (Thumb, 264 bytes, Stack size 40 bytes, stm32f4xx_ll_usart.o(.text.LL_USART_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = LL_USART_Init &rArr; __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LL_RCC_GetSystemClocksFreq
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uldivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232Init
+</UL>
+
+<P><STRONG><a name="[b9]"></a>LedBlinkExit</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, led.o(.text.LedBlinkExit))
+<BR><BR>[Calls]<UL><LI><a href="#[fb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
+</UL>
+<BR>[Called By]<UL><LI><a href="#[b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuUserProgramStartHook
+</UL>
+
+<P><STRONG><a name="[ad]"></a>LedBlinkInit</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, led.o(.text.LedBlinkInit), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopInitHook
+</UL>
+
+<P><STRONG><a name="[af]"></a>LedBlinkTask</STRONG> (Thumb, 44 bytes, Stack size 8 bytes, led.o(.text.LedBlinkTask), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[fb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[ae]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopServiceHook
+</UL>
+
+<P><STRONG><a name="[108]"></a>NetApp</STRONG> (Thumb, 148 bytes, Stack size 16 bytes, net.o(.text.NetApp))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = NetApp
+</UL>
+<BR>[Calls]<UL><LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_send
+</UL>
+<BR>[Called By]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+</UL>
+
+<P><STRONG><a name="[9a]"></a>NetDeferredInit</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, net.o(.text.NetDeferredInit))
+<BR><BR>[Called By]<UL><LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComDeferredInit
+</UL>
+
+<P><STRONG><a name="[10a]"></a>NetInit</STRONG> (Thumb, 120 bytes, Stack size 16 bytes, net.o(.text.NetInit), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[111]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_request
+<LI><a href="#[110]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_init
+<LI><a href="#[10d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_listen
+<LI><a href="#[10c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_init
+<LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorGetExtension
+<LI><a href="#[113]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorSetExtension
+<LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_get_mac
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init_mac
+<LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_init
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+
+<P><STRONG><a name="[a6]"></a>NetReceivePacket</STRONG> (Thumb, 276 bytes, Stack size 32 bytes, net.o(.text.NetReceivePacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 196<LI>Call Chain = NetReceivePacket &rArr; netdev_send &rArr; HAL_ETH_Transmit &rArr; ETH_Prepare_Tx_Descriptors
+</UL>
+<BR>[Calls]<UL><LI><a href="#[11a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_arp_timer
+<LI><a href="#[118]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_arp_arpin
+<LI><a href="#[117]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_arp_out
+<LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+<LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;htons
+<LI><a href="#[119]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_send
+<LI><a href="#[114]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;netdev_read
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+</UL>
+
+<P><STRONG><a name="[aa]"></a>NetTransmitPacket</STRONG> (Thumb, 64 bytes, Stack size 16 bytes, net.o(.text.NetTransmitPacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = NetTransmitPacket
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+</UL>
+
+<P><STRONG><a name="[11b]"></a>NvmDone</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, nvm.o(.text.NvmDone))
+<BR><BR>[Stack]<UL><LI>Max Depth = 184<LI>Call Chain = NvmDone &rArr; FlashWriteChecksum &rArr; FlashWrite &rArr; FlashAddToBlock &rArr; FlashSwitchBlock &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ca]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashDone
+<LI><a href="#[d4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteChecksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[11c]"></a>NvmErase</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, nvm.o(.text.NvmErase))
+<BR><BR>[Stack]<UL><LI>Max Depth = 128<LI>Call Chain = NvmErase &rArr; FlashErase &rArr; HAL_FLASHEx_Erase &rArr; OUTLINED_FUNCTION_0 &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[b6]"></a>NvmGetUserProgBaseAddress</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, nvm.o(.text.NvmGetUserProgBaseAddress))
+<BR><BR>[Calls]<UL><LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashGetUserProgBaseAddress
+</UL>
+<BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[8a]"></a>NvmInit</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, nvm.o(.text.NvmInit))
+<BR><BR>[Calls]<UL><LI><a href="#[11e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+</UL>
+
+<P><STRONG><a name="[b2]"></a>NvmVerifyChecksum</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, nvm.o(.text.NvmVerifyChecksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = NvmVerifyChecksum &rArr; FlashVerifyChecksum
+</UL>
+<BR>[Calls]<UL><LI><a href="#[11f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashVerifyChecksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[120]"></a>NvmWrite</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, nvm.o(.text.NvmWrite))
+<BR><BR>[Stack]<UL><LI>Max Depth = 152<LI>Call Chain = NvmWrite &rArr; FlashWrite &rArr; FlashAddToBlock &rArr; FlashSwitchBlock &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWrite
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[106]"></a>RCC_GetSystemClockFreq</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, stm32f4xx_ll_rcc.o(.text.RCC_GetSystemClockFreq))
+<BR><BR>[Calls]<UL><LI><a href="#[127]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_PLL_GetFreqDomain_SYS
+</UL>
+<BR>[Called By]<UL><LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LL_RCC_GetSystemClocksFreq
+</UL>
+
+<P><STRONG><a name="[127]"></a>RCC_PLL_GetFreqDomain_SYS</STRONG> (Thumb, 64 bytes, Stack size 0 bytes, stm32f4xx_ll_rcc.o(.text.RCC_PLL_GetFreqDomain_SYS))
+<BR><BR>[Called By]<UL><LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_GetSystemClockFreq
+</UL>
+
+<P><STRONG><a name="[9f]"></a>Rs232Init</STRONG> (Thumb, 60 bytes, Stack size 40 bytes, rs232.o(.text.Rs232Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = Rs232Init &rArr; LL_USART_Init &rArr; __aeabi_uldivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LL_USART_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComInit
+</UL>
+
+<P><STRONG><a name="[a4]"></a>Rs232ReceivePacket</STRONG> (Thumb, 120 bytes, Stack size 16 bytes, rs232.o(.text.Rs232ReceivePacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = Rs232ReceivePacket &rArr; CpuMemCopy
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+<LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuMemCopy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+</UL>
+
+<P><STRONG><a name="[a8]"></a>Rs232TransmitPacket</STRONG> (Thumb, 44 bytes, Stack size 16 bytes, rs232.o(.text.Rs232TransmitPacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = Rs232TransmitPacket &rArr; Rs232TransmitByte &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitByte
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+</UL>
+
+<P><STRONG><a name="[129]"></a>SharedParamsInit</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, shared_params.o(.text.SharedParamsInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = SharedParamsInit &rArr; SharedParamsWriteChecksum
+</UL>
+<BR>[Calls]<UL><LI><a href="#[12b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsWriteChecksum
+<LI><a href="#[12a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsValidateBuffer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[12c]"></a>SharedParamsReadByIndex</STRONG> (Thumb, 44 bytes, Stack size 16 bytes, shared_params.o(.text.SharedParamsReadByIndex))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = SharedParamsReadByIndex &rArr; SharedParamsValidateBuffer
+</UL>
+<BR>[Calls]<UL><LI><a href="#[12a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsValidateBuffer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[9]"></a>SysTick_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, main.o(.text.SysTick_Handler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(RESET)
+</UL>
+<P><STRONG><a name="[65]"></a>SystemInit</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, system_stm32f4xx.o(.text.SystemInit))
+<BR>[Address Reference Count : 1]<UL><LI> startup_stm32f429xx.o(.text)
+</UL>
+<P><STRONG><a name="[82]"></a>TimerGet</STRONG> (Thumb, 12 bytes, Stack size 8 bytes, timer.o(.text.TimerGet))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerUpdate
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+<LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CanTransmitPacket
+<LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+<LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232ReceivePacket
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTimeoutReset
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorCheck
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorRestartTimer
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LedBlinkTask
+<LI><a href="#[74]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_PHY_IO_GetTick
+<LI><a href="#[144]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;clock_time
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+<LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitByte
+</UL>
+
+<P><STRONG><a name="[89]"></a>TimerInit</STRONG> (Thumb, 92 bytes, Stack size 12 bytes, timer.o(.text.TimerInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = TimerInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+</UL>
+
+<P><STRONG><a name="[b5]"></a>TimerReset</STRONG> (Thumb, 48 bytes, Stack size 0 bytes, timer.o(.text.TimerReset))
+<BR><BR>[Called By]<UL><LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+</UL>
+
+<P><STRONG><a name="[8d]"></a>TimerUpdate</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, timer.o(.text.TimerUpdate))
+<BR><BR>[Called By]<UL><LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootTask
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+
+<P><STRONG><a name="[18c]"></a>UsbConnectHook</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, hooks.o(.text.UsbConnectHook))
+<BR><BR>[Called By]<UL><LI><a href="#[196]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_umount_cb
+<LI><a href="#[18b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_mount_cb
+</UL>
+
+<P><STRONG><a name="[193]"></a>UsbEnterLowPowerModeHook</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, hooks.o(.text.UsbEnterLowPowerModeHook))
+<BR><BR>[Called By]<UL><LI><a href="#[192]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_suspend_cb
+</UL>
+
+<P><STRONG><a name="[9d]"></a>UsbFree</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, usb.o(.text.UsbFree))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = UsbFree &rArr; tud_disconnect
+</UL>
+<BR>[Calls]<UL><LI><a href="#[12f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_PCD_MspDeInit
+<LI><a href="#[12e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_disconnect
+</UL>
+<BR>[Called By]<UL><LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComFree
+</UL>
+
+<P><STRONG><a name="[a0]"></a>UsbInit</STRONG> (Thumb, 88 bytes, Stack size 16 bytes, usb.o(.text.UsbInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 96<LI>Call Chain = UsbInit &rArr; tud_rhport_init &rArr; dcd_init &rArr; dwc2_core_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[130]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_PCD_MspInit
+<LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorGetExtension
+<LI><a href="#[113]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BackDoorSetExtension
+<LI><a href="#[131]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_rhport_init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComInit
+</UL>
+
+<P><STRONG><a name="[18e]"></a>UsbLeaveLowPowerModeHook</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, hooks.o(.text.UsbLeaveLowPowerModeHook))
+<BR><BR>[Called By]<UL><LI><a href="#[18d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_resume_cb
+</UL>
+
+<P><STRONG><a name="[a5]"></a>UsbReceivePacket</STRONG> (Thumb, 104 bytes, Stack size 24 bytes, usb.o(.text.UsbReceivePacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 352<LI>Call Chain = UsbReceivePacket &rArr; tud_task_ext &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+<LI><a href="#[132]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceiveByte
+<LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuMemCopy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+</UL>
+
+<P><STRONG><a name="[a9]"></a>UsbTransmitPacket</STRONG> (Thumb, 80 bytes, Stack size 16 bytes, usb.o(.text.UsbTransmitPacket))
+<BR><BR>[Stack]<UL><LI>Max Depth = 272<LI>Call Chain = UsbTransmitPacket &rArr; tud_vendor_n_write &rArr; tu_edpt_stream_write &rArr; tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[138]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_write_flush
+<LI><a href="#[137]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_write
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+</UL>
+
+<P><STRONG><a name="[9e]"></a>XcpInit</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, xcp.o(.text.XcpInit))
+<BR><BR>[Called By]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComInit
+</UL>
+
+<P><STRONG><a name="[a1]"></a>XcpIsConnected</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, xcp.o(.text.XcpIsConnected))
+<BR><BR>[Called By]<UL><LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComIsConnected
+</UL>
+
+<P><STRONG><a name="[a3]"></a>XcpPacketReceived</STRONG> (Thumb, 640 bytes, Stack size 24 bytes, xcp.o(.text.XcpPacketReceived))
+<BR><BR>[Stack]<UL><LI>Max Depth = 312<LI>Call Chain = XcpPacketReceived &rArr; ComTransmitPacket &rArr; UsbTransmitPacket &rArr; tud_vendor_n_write &rArr; tu_edpt_stream_write &rArr; tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[13a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComGetActiveInterfaceMaxTxLen
+<LI><a href="#[139]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComGetActiveInterfaceMaxRxLen
+<LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmInit
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuStartUserProgram
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[11b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmDone
+<LI><a href="#[11c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmErase
+<LI><a href="#[b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuMemSet
+<LI><a href="#[120]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NvmWrite
+<LI><a href="#[13b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+</UL>
+
+<P><STRONG><a name="[ab]"></a>XcpPacketTransmitted</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, xcp.o(.text.XcpPacketTransmitted))
+<BR><BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+</UL>
+
+<P><STRONG><a name="[144]"></a>clock_time</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, clock-arch.o(.text.clock_time))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = clock_time &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[122]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;timer_expired
+<LI><a href="#[169]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;timer_set
+</UL>
+
+<P><STRONG><a name="[15f]"></a>dcd_connect</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_connect))
+<BR><BR>[Called By]<UL><LI><a href="#[15b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_init
+</UL>
+
+<P><STRONG><a name="[15e]"></a>dcd_disconnect</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_disconnect))
+<BR><BR>[Called By]<UL><LI><a href="#[15b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_init
+<LI><a href="#[12e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_disconnect
+</UL>
+
+<P><STRONG><a name="[1ab]"></a>dcd_edpt0_status_complete</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, usbd_control.o(.text.dcd_edpt0_status_complete))
+<BR><BR>[Called By]<UL><LI><a href="#[197]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_xfer_cb
+</UL>
+
+<P><STRONG><a name="[1ae]"></a>dcd_edpt_clear_stall</STRONG> (Thumb, 64 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_edpt_clear_stall))
+<BR><BR>[Called By]<UL><LI><a href="#[199]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_clear_stall
+</UL>
+
+<P><STRONG><a name="[14a]"></a>dcd_edpt_close_all</STRONG> (Thumb, 144 bytes, Stack size 24 bytes, dcd_dwc2.o(.text.dcd_edpt_close_all))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = dcd_edpt_close_all &rArr; dfifo_device_init &rArr; dfifo_alloc
+</UL>
+<BR>[Calls]<UL><LI><a href="#[14b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_device_init
+<LI><a href="#[14c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_unlock
+<LI><a href="#[124]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_lock
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[14d]"></a>dcd_edpt_open</STRONG> (Thumb, 48 bytes, Stack size 16 bytes, dcd_dwc2.o(.text.dcd_edpt_open))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = dcd_edpt_open &rArr; edpt_activate
+</UL>
+<BR>[Calls]<UL><LI><a href="#[14f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_activate
+<LI><a href="#[14e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_alloc
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_open
+</UL>
+
+<P><STRONG><a name="[150]"></a>dcd_edpt_stall</STRONG> (Thumb, 36 bytes, Stack size 16 bytes, dcd_dwc2.o(.text.dcd_edpt_stall))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = dcd_edpt_stall &rArr; edpt_disable
+</UL>
+<BR>[Calls]<UL><LI><a href="#[151]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_disable
+</UL>
+<BR>[Called By]<UL><LI><a href="#[19f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_stall
+<LI><a href="#[197]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_xfer_cb
+<LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[152]"></a>dcd_edpt_xfer</STRONG> (Thumb, 68 bytes, Stack size 24 bytes, dcd_dwc2.o(.text.dcd_edpt_xfer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[154]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_schedule_packets
+<LI><a href="#[153]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_2
+<LI><a href="#[123]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_3
+<LI><a href="#[14c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_unlock
+</UL>
+<BR>[Called By]<UL><LI><a href="#[165]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_set_address
+<LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+</UL>
+
+<P><STRONG><a name="[155]"></a>dcd_event_handler</STRONG> (Thumb, 488 bytes, Stack size 40 bytes, usbd.o(.text.dcd_event_handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = dcd_event_handler &rArr; tu_fifo_write
+</UL>
+<BR>[Calls]<UL><LI><a href="#[126]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_event_hook_cb
+<LI><a href="#[15a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[125]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_4
+<LI><a href="#[159]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_3
+<LI><a href="#[158]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_6
+<LI><a href="#[156]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_7
+<LI><a href="#[157]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write
+</UL>
+<BR>[Called By]<UL><LI><a href="#[164]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;handle_ep_irq
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[15b]"></a>dcd_init</STRONG> (Thumb, 156 bytes, Stack size 24 bytes, dcd_dwc2.o(.text.dcd_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = dcd_init &rArr; dwc2_core_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[15f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_connect
+<LI><a href="#[15e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_disconnect
+<LI><a href="#[15d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dwc2_core_init
+<LI><a href="#[15c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dwc2_core_is_highspeed
+</UL>
+<BR>[Called By]<UL><LI><a href="#[131]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_rhport_init
+</UL>
+
+<P><STRONG><a name="[1b4]"></a>dcd_int_disable</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_int_disable))
+<BR><BR>[Called By]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_int_set
+</UL>
+
+<P><STRONG><a name="[191]"></a>dcd_int_enable</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_int_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_int_set
+<LI><a href="#[131]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_rhport_init
+</UL>
+
+<P><STRONG><a name="[135]"></a>dcd_int_handler</STRONG> (Thumb, 1004 bytes, Stack size 64 bytes, dcd_dwc2.o(.text.dcd_int_handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 288<LI>Call Chain = dcd_int_handler &rArr; handle_ep_irq &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[163]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_read_packet
+<LI><a href="#[164]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;handle_ep_irq
+<LI><a href="#[161]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[160]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_4
+<LI><a href="#[151]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_disable
+<LI><a href="#[14b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_device_init
+<LI><a href="#[14c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_unlock
+<LI><a href="#[124]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_lock
+<LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+<LI><a href="#[162]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write_n_const_addr_full_words
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceivePacket
+</UL>
+
+<P><STRONG><a name="[165]"></a>dcd_set_address</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_set_address))
+<BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = dcd_set_address &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[152]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_xfer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[19a]"></a>dcd_sof_enable</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.dcd_sof_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[163]"></a>dfifo_read_packet</STRONG> (Thumb, 48 bytes, Stack size 8 bytes, dwc2_common.o(.text.dfifo_read_packet))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = dfifo_read_packet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[16f]"></a>dfifo_write_packet</STRONG> (Thumb, 56 bytes, Stack size 8 bytes, dwc2_common.o(.text.dfifo_write_packet))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = dfifo_write_packet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[16d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;epin_write_tx_fifo
+</UL>
+
+<P><STRONG><a name="[166]"></a>dhcpc_appcall</STRONG> (Thumb, 456 bytes, Stack size 16 bytes, dhcpc.o(.text.dhcpc_appcall))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = dhcpc_appcall &rArr; send_request &rArr; create_msg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_send
+<LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;htons
+<LI><a href="#[169]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;timer_set
+<LI><a href="#[147]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;create_msg
+<LI><a href="#[168]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;send_request
+<LI><a href="#[167]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;parse_msg
+<LI><a href="#[121]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+</UL>
+<BR>[Called By]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+</UL>
+
+<P><STRONG><a name="[110]"></a>dhcpc_init</STRONG> (Thumb, 44 bytes, Stack size 24 bytes, dhcpc.o(.text.dhcpc_init), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[16a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_udp_new
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[111]"></a>dhcpc_request</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, dhcpc.o(.text.dhcpc_request), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[15d]"></a>dwc2_core_init</STRONG> (Thumb, 332 bytes, Stack size 24 bytes, dwc2_common.o(.text.dwc2_core_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = dwc2_core_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[16c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dwc2_phy_update
+<LI><a href="#[16b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;reset_core
+</UL>
+<BR>[Called By]<UL><LI><a href="#[15b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_init
+</UL>
+
+<P><STRONG><a name="[15c]"></a>dwc2_core_is_highspeed</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, dwc2_common.o(.text.dwc2_core_is_highspeed))
+<BR><BR>[Called By]<UL><LI><a href="#[15b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_init
+</UL>
+
+<P><STRONG><a name="[115]"></a>htons</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, uip.o(.text.htons))
+<BR><BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+<LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+</UL>
+
+<P><STRONG><a name="[64]"></a>main</STRONG> (Thumb, 200 bytes, Stack size 80 bytes, main.o(.text.main))
+<BR><BR>[Stack]<UL><LI>Max Depth = 456<LI>Call Chain = main &rArr; BootTask &rArr; ComTask &rArr; UsbReceivePacket &rArr; tud_task_ext &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_ClockConfig
+<LI><a href="#[102]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_OscConfig
+<LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Init
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootTask
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComDeferredInit
+<LI><a href="#[12c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsReadByIndex
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BootInit
+<LI><a href="#[129]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsInit
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;AssertFailure
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> entry9a.o(.ARM.Collect$$$$0000000B)
+</UL>
+<P><STRONG><a name="[10f]"></a>netdev_get_mac</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, netdev.o(.text.netdev_get_mac), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[10b]"></a>netdev_init</STRONG> (Thumb, 140 bytes, Stack size 176 bytes, netdev.o(.text.netdev_init), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_SetMACConfig
+<LI><a href="#[175]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_GetMACConfig
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Start
+<LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Init
+<LI><a href="#[104]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LAN8742_GetLinkState
+<LI><a href="#[174]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LAN8742_Init
+<LI><a href="#[173]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LAN8742_RegisterBusIO
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[10e]"></a>netdev_init_mac</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, netdev.o(.text.netdev_init_mac), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[114]"></a>netdev_read</STRONG> (Thumb, 128 bytes, Stack size 40 bytes, netdev.o(.text.netdev_read))
+<BR><BR>[Stack]<UL><LI>Max Depth = 152<LI>Call Chain = netdev_read &rArr; HAL_ETH_ReadData &rArr; ETH_UpdateDescriptor &rArr; HAL_ETH_RxAllocateCallback
+</UL>
+<BR>[Calls]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_ReadData
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+</UL>
+
+<P><STRONG><a name="[119]"></a>netdev_send</STRONG> (Thumb, 128 bytes, Stack size 96 bytes, netdev.o(.text.netdev_send))
+<BR><BR>[Stack]<UL><LI>Max Depth = 164<LI>Call Chain = netdev_send &rArr; HAL_ETH_Transmit &rArr; ETH_Prepare_Tx_Descriptors
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ea]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Transmit
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+</UL>
+
+<P><STRONG><a name="[122]"></a>timer_expired</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, uip_timer.o(.text.timer_expired))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = timer_expired &rArr; clock_time &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[144]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;clock_time
+</UL>
+<BR>[Called By]<UL><LI><a href="#[121]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+</UL>
+
+<P><STRONG><a name="[169]"></a>timer_set</STRONG> (Thumb, 14 bytes, Stack size 8 bytes, uip_timer.o(.text.timer_set))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = timer_set &rArr; clock_time &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[144]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;clock_time
+</UL>
+<BR>[Called By]<UL><LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+</UL>
+
+<P><STRONG><a name="[19c]"></a>tu_edpt_bind_driver</STRONG> (Thumb, 36 bytes, Stack size 16 bytes, tusb.o(.text.tu_edpt_bind_driver))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = tu_edpt_bind_driver
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[1ad]"></a>tu_edpt_claim</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, tusb.o(.text.tu_edpt_claim))
+<BR><BR>[Called By]<UL><LI><a href="#[17e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_claim
+</UL>
+
+<P><STRONG><a name="[1b2]"></a>tu_edpt_release</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, tusb.o(.text.tu_edpt_release))
+<BR><BR>[Called By]<UL><LI><a href="#[17f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_release
+</UL>
+
+<P><STRONG><a name="[1b5]"></a>tu_edpt_stream_deinit</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, tusb.o(.text.tu_edpt_stream_deinit))
+<BR><BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_deinit
+</UL>
+
+<P><STRONG><a name="[178]"></a>tu_edpt_stream_init</STRONG> (Thumb, 42 bytes, Stack size 16 bytes, tusb.o(.text.tu_edpt_stream_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = tu_edpt_stream_init &rArr; tu_fifo_config
+</UL>
+<BR>[Calls]<UL><LI><a href="#[179]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_config
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_init
+</UL>
+
+<P><STRONG><a name="[17a]"></a>tu_edpt_stream_read</STRONG> (Thumb, 34 bytes, Stack size 16 bytes, tusb.o(.text.tu_edpt_stream_read))
+<BR><BR>[Stack]<UL><LI>Max Depth = 248<LI>Call Chain = tu_edpt_stream_read &rArr; tu_edpt_stream_read_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+<LI><a href="#[17b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read_n
+</UL>
+<BR>[Called By]<UL><LI><a href="#[134]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_read
+</UL>
+
+<P><STRONG><a name="[17c]"></a>tu_edpt_stream_read_xfer</STRONG> (Thumb, 204 bytes, Stack size 24 bytes, tusb.o(.text.tu_edpt_stream_read_xfer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 232<LI>Call Chain = tu_edpt_stream_read_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[17d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_remaining
+<LI><a href="#[17f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_release
+<LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+<LI><a href="#[17e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_claim
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_xfer_cb
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_open
+<LI><a href="#[17a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read
+</UL>
+
+<P><STRONG><a name="[180]"></a>tu_edpt_stream_write</STRONG> (Thumb, 152 bytes, Stack size 24 bytes, tusb.o(.text.tu_edpt_stream_write))
+<BR><BR>[Stack]<UL><LI>Max Depth = 248<LI>Call Chain = tu_edpt_stream_write &rArr; tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[181]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write_n
+<LI><a href="#[182]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_count
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+<LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+<LI><a href="#[17e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_claim
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[137]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_write
+</UL>
+
+<P><STRONG><a name="[183]"></a>tu_edpt_stream_write_xfer</STRONG> (Thumb, 100 bytes, Stack size 16 bytes, tusb.o(.text.tu_edpt_stream_write_xfer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 224<LI>Call Chain = tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[17f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_release
+<LI><a href="#[17b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read_n
+<LI><a href="#[182]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_count
+<LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+<LI><a href="#[17e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_claim
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_xfer_cb
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_open
+<LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+<LI><a href="#[138]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_write_flush
+</UL>
+
+<P><STRONG><a name="[184]"></a>tu_edpt_stream_write_zlp_if_needed</STRONG> (Thumb, 88 bytes, Stack size 16 bytes, tusb.o(.text.tu_edpt_stream_write_zlp_if_needed))
+<BR><BR>[Stack]<UL><LI>Max Depth = 224<LI>Call Chain = tu_edpt_stream_write_zlp_if_needed &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+<LI><a href="#[17e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_claim
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_xfer_cb
+</UL>
+
+<P><STRONG><a name="[1b1]"></a>tu_edpt_validate</STRONG> (Thumb, 164 bytes, Stack size 16 bytes, tusb.o(.text.tu_edpt_validate))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = tu_edpt_validate
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_open
+</UL>
+
+<P><STRONG><a name="[18f]"></a>tu_fifo_clear</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_clear))
+<BR><BR>[Called By]<UL><LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_reset
+<LI><a href="#[131]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_rhport_init
+</UL>
+
+<P><STRONG><a name="[179]"></a>tu_fifo_config</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, tusb_fifo.o(.text.tu_fifo_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = tu_fifo_config
+</UL>
+<BR>[Called By]<UL><LI><a href="#[178]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_init
+</UL>
+
+<P><STRONG><a name="[182]"></a>tu_fifo_count</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_count))
+<BR><BR>[Called By]<UL><LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+<LI><a href="#[133]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_available
+</UL>
+
+<P><STRONG><a name="[186]"></a>tu_fifo_full</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_full))
+<BR><BR>[Called By]<UL><LI><a href="#[157]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write
+</UL>
+
+<P><STRONG><a name="[185]"></a>tu_fifo_read</STRONG> (Thumb, 30 bytes, Stack size 16 bytes, tusb_fifo.o(.text.tu_fifo_read))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = tu_fifo_read &rArr; _tu_fifo_peek
+</UL>
+<BR>[Calls]<UL><LI><a href="#[142]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;advance_index
+<LI><a href="#[13f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_peek
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[17b]"></a>tu_fifo_read_n</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_read_n))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = tu_fifo_read_n &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[141]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_read_n
+</UL>
+<BR>[Called By]<UL><LI><a href="#[17a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+</UL>
+
+<P><STRONG><a name="[16e]"></a>tu_fifo_read_n_const_addr_full_words</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_read_n_const_addr_full_words))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[141]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_read_n
+</UL>
+<BR>[Called By]<UL><LI><a href="#[16d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;epin_write_tx_fifo
+</UL>
+
+<P><STRONG><a name="[17d]"></a>tu_fifo_remaining</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_remaining))
+<BR><BR>[Called By]<UL><LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+</UL>
+
+<P><STRONG><a name="[157]"></a>tu_fifo_write</STRONG> (Thumb, 74 bytes, Stack size 16 bytes, tusb_fifo.o(.text.tu_fifo_write))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = tu_fifo_write
+</UL>
+<BR>[Calls]<UL><LI><a href="#[186]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_full
+<LI><a href="#[142]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;advance_index
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+</UL>
+
+<P><STRONG><a name="[181]"></a>tu_fifo_write_n</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_write_n))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = tu_fifo_write_n &rArr; _tu_fifo_write_n &rArr; _ff_push_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[143]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_write_n
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_xfer_cb
+<LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+</UL>
+
+<P><STRONG><a name="[162]"></a>tu_fifo_write_n_const_addr_full_words</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, tusb_fifo.o(.text.tu_fifo_write_n_const_addr_full_words))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = tu_fifo_write_n_const_addr_full_words &rArr; _tu_fifo_write_n &rArr; _ff_push_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[143]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_write_n
+</UL>
+<BR>[Called By]<UL><LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[187]"></a>tud_control_status</STRONG> (Thumb, 24 bytes, Stack size 16 bytes, usbd_control.o(.text.tud_control_status))
+<BR><BR>[Stack]<UL><LI>Max Depth = 224<LI>Call Chain = tud_control_status &rArr; status_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[177]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;status_stage_xact
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[188]"></a>tud_control_xfer</STRONG> (Thumb, 92 bytes, Stack size 24 bytes, usbd_control.o(.text.tud_control_xfer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 256<LI>Call Chain = tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[148]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;data_stage_xact
+<LI><a href="#[177]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;status_stage_xact
+</UL>
+<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_control_xfer_cb
+<LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[1a0]"></a>tud_descriptor_bos_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usb_descriptors.o(.text.tud_descriptor_bos_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[19b]"></a>tud_descriptor_configuration_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usb_descriptors.o(.text.tud_descriptor_configuration_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[19e]"></a>tud_descriptor_device_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usb_descriptors.o(.text.tud_descriptor_device_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[1a1]"></a>tud_descriptor_device_qualifier_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usbd.o(.text.tud_descriptor_device_qualifier_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[1a2]"></a>tud_descriptor_other_speed_configuration_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usbd.o(.text.tud_descriptor_other_speed_configuration_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[189]"></a>tud_descriptor_string_cb</STRONG> (Thumb, 208 bytes, Stack size 40 bytes, usb_descriptors.o(.text.tud_descriptor_string_cb))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = tud_descriptor_string_cb
+</UL>
+<BR>[Calls]<UL><LI><a href="#[18a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;strlen
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[12e]"></a>tud_disconnect</STRONG> (Thumb, 16 bytes, Stack size 8 bytes, usbd.o(.text.tud_disconnect))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tud_disconnect
+</UL>
+<BR>[Calls]<UL><LI><a href="#[15e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_disconnect
+</UL>
+<BR>[Called By]<UL><LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbFree
+</UL>
+
+<P><STRONG><a name="[126]"></a>tud_event_hook_cb</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, usbd.o(.text.tud_event_hook_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+<LI><a href="#[125]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_4
+</UL>
+
+<P><STRONG><a name="[18b]"></a>tud_mount_cb</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, usb.o(.text.tud_mount_cb))
+<BR><BR>[Calls]<UL><LI><a href="#[18c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbConnectHook
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[18d]"></a>tud_resume_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usb.o(.text.tud_resume_cb))
+<BR><BR>[Calls]<UL><LI><a href="#[18e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbLeaveLowPowerModeHook
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[131]"></a>tud_rhport_init</STRONG> (Thumb, 196 bytes, Stack size 32 bytes, usbd.o(.text.tud_rhport_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = tud_rhport_init &rArr; dcd_init &rArr; dwc2_core_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[15b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_init
+<LI><a href="#[190]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_app_driver_get_cb
+<LI><a href="#[191]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_enable
+<LI><a href="#[18f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_clear
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbInit
+</UL>
+
+<P><STRONG><a name="[195]"></a>tud_sof_cb</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, usbd.o(.text.tud_sof_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[192]"></a>tud_suspend_cb</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, usb.o(.text.tud_suspend_cb))
+<BR><BR>[Calls]<UL><LI><a href="#[193]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbEnterLowPowerModeHook
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[136]"></a>tud_task_ext</STRONG> (Thumb, 1624 bytes, Stack size 72 bytes, usbd.o(.text.tud_task_ext))
+<BR><BR>[Stack]<UL><LI>Max Depth = 328<LI>Call Chain = tud_task_ext &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[189]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_string_cb
+<LI><a href="#[188]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_control_xfer
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_control_xfer_cb
+<LI><a href="#[1a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_bos_cb
+<LI><a href="#[19b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_configuration_cb
+<LI><a href="#[19e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_device_cb
+<LI><a href="#[150]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_stall
+<LI><a href="#[187]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_control_status
+<LI><a href="#[19f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_stall
+<LI><a href="#[165]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_set_address
+<LI><a href="#[19d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_set_request
+<LI><a href="#[14a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_close_all
+<LI><a href="#[199]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_clear_stall
+<LI><a href="#[197]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_xfer_cb
+<LI><a href="#[172]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_set_complete_callback
+<LI><a href="#[19a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_sof_enable
+<LI><a href="#[1a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_other_speed_configuration_cb
+<LI><a href="#[1a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_descriptor_device_qualifier_cb
+<LI><a href="#[195]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_sof_cb
+<LI><a href="#[145]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;configuration_reset
+<LI><a href="#[171]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;invoke_class_control
+<LI><a href="#[198]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_5
+<LI><a href="#[194]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_reset
+<LI><a href="#[185]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read
+<LI><a href="#[19c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_bind_driver
+<LI><a href="#[18d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_resume_cb
+<LI><a href="#[192]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_suspend_cb
+<LI><a href="#[196]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_umount_cb
+<LI><a href="#[18b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_mount_cb
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceivePacket
+</UL>
+
+<P><STRONG><a name="[196]"></a>tud_umount_cb</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, usb.o(.text.tud_umount_cb))
+<BR><BR>[Calls]<UL><LI><a href="#[18c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbConnectHook
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[69]"></a>tud_vendor_control_xfer_cb</STRONG> (Thumb, 48 bytes, Stack size 0 bytes, usb_descriptors.o(.text.tud_vendor_control_xfer_cb))
+<BR><BR>[Stack]<UL><LI>Max Depth = 256<LI>Call Chain = tud_vendor_control_xfer_cb &rArr; tud_control_xfer &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[188]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_control_xfer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+<BR>[Address Reference Count : 2]<UL><LI> usbd.o(.text.tud_task_ext)
+<LI> usbd.o(.rodata._usbd_driver)
+</UL>
+<P><STRONG><a name="[133]"></a>tud_vendor_n_available</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, vendor_device.o(.text.tud_vendor_n_available))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tud_vendor_n_available
+</UL>
+<BR>[Calls]<UL><LI><a href="#[182]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_count
+</UL>
+<BR>[Called By]<UL><LI><a href="#[132]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceiveByte
+</UL>
+
+<P><STRONG><a name="[134]"></a>tud_vendor_n_read</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, vendor_device.o(.text.tud_vendor_n_read))
+<BR><BR>[Stack]<UL><LI>Max Depth = 248<LI>Call Chain = tud_vendor_n_read &rArr; tu_edpt_stream_read &rArr; tu_edpt_stream_read_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[17a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read
+</UL>
+<BR>[Called By]<UL><LI><a href="#[132]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceiveByte
+</UL>
+
+<P><STRONG><a name="[137]"></a>tud_vendor_n_write</STRONG> (Thumb, 28 bytes, Stack size 8 bytes, vendor_device.o(.text.tud_vendor_n_write))
+<BR><BR>[Stack]<UL><LI>Max Depth = 256<LI>Call Chain = tud_vendor_n_write &rArr; tu_edpt_stream_write &rArr; tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbTransmitPacket
+</UL>
+
+<P><STRONG><a name="[138]"></a>tud_vendor_n_write_flush</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, vendor_device.o(.text.tud_vendor_n_write_flush))
+<BR><BR>[Stack]<UL><LI>Max Depth = 224<LI>Call Chain = tud_vendor_n_write_flush &rArr; tu_edpt_stream_write_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbTransmitPacket
+</UL>
+
+<P><STRONG><a name="[1b7]"></a>tud_vendor_rx_cb</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, vendor_device.o(.text.tud_vendor_rx_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_xfer_cb
+</UL>
+
+<P><STRONG><a name="[1b8]"></a>tud_vendor_tx_cb</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, vendor_device.o(.text.tud_vendor_tx_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_xfer_cb
+</UL>
+
+<P><STRONG><a name="[1a4]"></a>uip_add32</STRONG> (Thumb, 92 bytes, Stack size 20 bytes, uip.o(.text.uip_add32))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = uip_add32
+</UL>
+<BR>[Called By]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+<LI><a href="#[1a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_add_rcv_nxt
+</UL>
+
+<P><STRONG><a name="[118]"></a>uip_arp_arpin</STRONG> (Thumb, 140 bytes, Stack size 16 bytes, uip_arp.o(.text.uip_arp_arpin))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = uip_arp_arpin &rArr; uip_arp_update
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_arp_update
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+</UL>
+
+<P><STRONG><a name="[117]"></a>uip_arp_out</STRONG> (Thumb, 204 bytes, Stack size 20 bytes, uip_arp.o(.text.uip_arp_out))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = uip_arp_out
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+</UL>
+
+<P><STRONG><a name="[11a]"></a>uip_arp_timer</STRONG> (Thumb, 52 bytes, Stack size 16 bytes, uip_arp.o(.text.uip_arp_timer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = uip_arp_timer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+</UL>
+
+<P><STRONG><a name="[10c]"></a>uip_init</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, uip.o(.text.uip_init), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[1a6]"></a>uip_ipchksum</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, uip.o(.text.uip_ipchksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = uip_ipchksum &rArr; chksum
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;chksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+</UL>
+
+<P><STRONG><a name="[10d]"></a>uip_listen</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, uip.o(.text.uip_listen), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetInit
+</UL>
+
+<P><STRONG><a name="[116]"></a>uip_process</STRONG> (Thumb, 2136 bytes, Stack size 32 bytes, uip.o(.text.uip_process))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = uip_process &rArr; dhcpc_appcall &rArr; send_request &rArr; create_msg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[108]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetApp
+<LI><a href="#[1a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_tcpchksum
+<LI><a href="#[1a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_ipchksum
+<LI><a href="#[1a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_add32
+<LI><a href="#[1a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_add_rcv_nxt
+<LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetReceivePacket
+</UL>
+
+<P><STRONG><a name="[109]"></a>uip_send</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, uip.o(.text.uip_send))
+<BR><BR>[Calls]<UL><LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[108]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NetApp
+<LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+<LI><a href="#[168]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;send_request
+</UL>
+
+<P><STRONG><a name="[1a8]"></a>uip_tcpchksum</STRONG> (Thumb, 60 bytes, Stack size 16 bytes, uip.o(.text.uip_tcpchksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = uip_tcpchksum &rArr; chksum
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;chksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+</UL>
+
+<P><STRONG><a name="[16a]"></a>uip_udp_new</STRONG> (Thumb, 72 bytes, Stack size 16 bytes, uip.o(.text.uip_udp_new), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[110]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_init
+</UL>
+
+<P><STRONG><a name="[190]"></a>usbd_app_driver_get_cb</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, usbd.o(.text.usbd_app_driver_get_cb))
+<BR><BR>[Called By]<UL><LI><a href="#[131]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_rhport_init
+</UL>
+
+<P><STRONG><a name="[1a9]"></a>usbd_control_reset</STRONG> (Thumb, 12 bytes, Stack size 8 bytes, usbd_control.o(.text.usbd_control_reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usbd_control_reset
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1aa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr8
+</UL>
+<BR>[Called By]<UL><LI><a href="#[194]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_reset
+</UL>
+
+<P><STRONG><a name="[172]"></a>usbd_control_set_complete_callback</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, usbd_control.o(.text.usbd_control_set_complete_callback))
+<BR><BR>[Called By]<UL><LI><a href="#[171]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;invoke_class_control
+<LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[19d]"></a>usbd_control_set_request</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, usbd_control.o(.text.usbd_control_set_request))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[197]"></a>usbd_control_xfer_cb</STRONG> (Thumb, 180 bytes, Stack size 16 bytes, usbd_control.o(.text.usbd_control_xfer_cb))
+<BR><BR>[Stack]<UL><LI>Max Depth = 248<LI>Call Chain = usbd_control_xfer_cb &rArr; data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1ab]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt0_status_complete
+<LI><a href="#[148]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;data_stage_xact
+<LI><a href="#[177]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;status_stage_xact
+<LI><a href="#[150]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_stall
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[17e]"></a>usbd_edpt_claim</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, usbd.o(.text.usbd_edpt_claim))
+<BR><BR>[Calls]<UL><LI><a href="#[1ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_8
+<LI><a href="#[1ad]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_claim
+</UL>
+<BR>[Called By]<UL><LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+<LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+<LI><a href="#[184]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_zlp_if_needed
+</UL>
+
+<P><STRONG><a name="[199]"></a>usbd_edpt_clear_stall</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, usbd.o(.text.usbd_edpt_clear_stall))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usbd_edpt_clear_stall
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1ae]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_clear_stall
+<LI><a href="#[1af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[1b0]"></a>usbd_edpt_open</STRONG> (Thumb, 72 bytes, Stack size 16 bytes, usbd.o(.text.usbd_edpt_open))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = usbd_edpt_open &rArr; dcd_edpt_open &rArr; edpt_activate
+</UL>
+<BR>[Calls]<UL><LI><a href="#[14d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_open
+<LI><a href="#[1b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_validate
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_open
+</UL>
+
+<P><STRONG><a name="[17f]"></a>usbd_edpt_release</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, usbd.o(.text.usbd_edpt_release))
+<BR><BR>[Calls]<UL><LI><a href="#[1ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_8
+<LI><a href="#[1b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_release
+</UL>
+<BR>[Called By]<UL><LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+</UL>
+
+<P><STRONG><a name="[19f]"></a>usbd_edpt_stall</STRONG> (Thumb, 52 bytes, Stack size 8 bytes, usbd.o(.text.usbd_edpt_stall))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = usbd_edpt_stall &rArr; dcd_edpt_stall &rArr; edpt_disable
+</UL>
+<BR>[Calls]<UL><LI><a href="#[150]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_stall
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[149]"></a>usbd_edpt_xfer</STRONG> (Thumb, 64 bytes, Stack size 16 bytes, usbd.o(.text.usbd_edpt_xfer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 208<LI>Call Chain = usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[152]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_xfer
+<LI><a href="#[1b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_2
+<LI><a href="#[15a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+</UL>
+<BR>[Called By]<UL><LI><a href="#[148]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;data_stage_xact
+<LI><a href="#[177]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;status_stage_xact
+<LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+<LI><a href="#[180]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+<LI><a href="#[184]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_zlp_if_needed
+</UL>
+
+<P><STRONG><a name="[6f]"></a>usbd_int_set</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, usbd.o(.text.usbd_int_set))
+<BR><BR>[Calls]<UL><LI><a href="#[1b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_disable
+<LI><a href="#[191]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_enable
+</UL>
+<BR>[Called By]<UL><LI><a href="#[14c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_unlock
+<LI><a href="#[124]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_lock
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> usbd.o(.data..L_MergedGlobals)
+</UL>
+<P><STRONG><a name="[124]"></a>usbd_spin_lock</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, usbd.o(.text.usbd_spin_lock))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usbd_spin_lock
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_int_set
+</UL>
+<BR>[Called By]<UL><LI><a href="#[123]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_3
+<LI><a href="#[14a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_close_all
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[14c]"></a>usbd_spin_unlock</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, usbd.o(.text.usbd_spin_unlock))
+<BR><BR>[Calls]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_int_set
+</UL>
+<BR>[Called By]<UL><LI><a href="#[152]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_xfer
+<LI><a href="#[14a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_close_all
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[6b]"></a>vendord_deinit</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, vendor_device.o(.text.vendord_deinit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = vendord_deinit
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1b5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_deinit
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> usbd.o(.rodata._usbd_driver)
+</UL>
+<P><STRONG><a name="[6a]"></a>vendord_init</STRONG> (Thumb, 72 bytes, Stack size 32 bytes, vendor_device.o(.text.vendord_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = vendord_init &rArr; tu_edpt_stream_init &rArr; tu_fifo_config
+</UL>
+<BR>[Calls]<UL><LI><a href="#[178]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_init
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> usbd.o(.rodata._usbd_driver)
+</UL>
+<P><STRONG><a name="[6d]"></a>vendord_open</STRONG> (Thumb, 180 bytes, Stack size 24 bytes, vendor_device.o(.text.vendord_open))
+<BR><BR>[Stack]<UL><LI>Max Depth = 256<LI>Call Chain = vendord_open &rArr; tu_edpt_stream_read_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_open
+<LI><a href="#[1b6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> usbd.o(.rodata._usbd_driver)
+</UL>
+<P><STRONG><a name="[6c]"></a>vendord_reset</STRONG> (Thumb, 32 bytes, Stack size 16 bytes, vendor_device.o(.text.vendord_reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = vendord_reset
+</UL>
+<BR>[Calls]<UL><LI><a href="#[18f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_clear
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> usbd.o(.rodata._usbd_driver)
+</UL>
+<P><STRONG><a name="[6e]"></a>vendord_xfer_cb</STRONG> (Thumb, 100 bytes, Stack size 16 bytes, vendor_device.o(.text.vendord_xfer_cb))
+<BR><BR>[Stack]<UL><LI>Max Depth = 248<LI>Call Chain = vendord_xfer_cb &rArr; tu_edpt_stream_read_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1b8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_tx_cb
+<LI><a href="#[1b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_rx_cb
+<LI><a href="#[17c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_read_xfer
+<LI><a href="#[181]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write_n
+<LI><a href="#[183]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_xfer
+<LI><a href="#[184]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_edpt_stream_write_zlp_if_needed
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> usbd.o(.rodata._usbd_driver)
+</UL>
+<P><STRONG><a name="[1c6]"></a>__scatterload_copy</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_copy), UNUSED)
+
+<P><STRONG><a name="[1c7]"></a>__scatterload_null</STRONG> (Thumb, 2 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_null), UNUSED)
+
+<P><STRONG><a name="[1c8]"></a>__scatterload_zeroinit</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_zeroinit), UNUSED)
+<P>
+<H3>
+Local Symbols
+</H3>
+<P><STRONG><a name="[d9]"></a>OUTLINED_FUNCTION_1</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.OUTLINED_FUNCTION_1))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = OUTLINED_FUNCTION_1 &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Init
+</UL>
+
+<P><STRONG><a name="[da]"></a>OUTLINED_FUNCTION_4</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.OUTLINED_FUNCTION_4))
+<BR><BR>[Called By]<UL><LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_Start
+</UL>
+
+<P><STRONG><a name="[d5]"></a>OUTLINED_FUNCTION_3</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.OUTLINED_FUNCTION_3))
+<BR><BR>[Called By]<UL><LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_ConfigFilter
+</UL>
+
+<P><STRONG><a name="[d6]"></a>OUTLINED_FUNCTION_2</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.OUTLINED_FUNCTION_2))
+<BR><BR>[Called By]<UL><LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_GetRxMessage
+</UL>
+
+<P><STRONG><a name="[d7]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, stm32f4xx_hal_can.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_CAN_GetRxMessage
+</UL>
+
+<P><STRONG><a name="[c0]"></a>ETH_SetMACConfig</STRONG> (Thumb, 200 bytes, Stack size 24 bytes, stm32f4xx_hal_eth.o(.text.ETH_SetMACConfig), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[bb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+<LI><a href="#[c1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Delay
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_SetMACConfig
+<LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Init
+</UL>
+
+<P><STRONG><a name="[bf]"></a>ETH_SetDMAConfig</STRONG> (Thumb, 152 bytes, Stack size 24 bytes, stm32f4xx_hal_eth.o(.text.ETH_SetDMAConfig), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[bb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+</UL>
+<BR>[Called By]<UL><LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Init
+</UL>
+
+<P><STRONG><a name="[e6]"></a>OUTLINED_FUNCTION_4</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_eth.o(.text.OUTLINED_FUNCTION_4), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_UpdateDescriptor
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Start
+</UL>
+
+<P><STRONG><a name="[e7]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_eth.o(.text.OUTLINED_FUNCTION_0), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[c1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Delay
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Start
+</UL>
+
+<P><STRONG><a name="[e8]"></a>OUTLINED_FUNCTION_2</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_eth.o(.text.OUTLINED_FUNCTION_2), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[ba]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_FlushTransmitFIFO
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Start
+</UL>
+
+<P><STRONG><a name="[e9]"></a>OUTLINED_FUNCTION_3</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, stm32f4xx_hal_eth.o(.text.OUTLINED_FUNCTION_3), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Start
+</UL>
+
+<P><STRONG><a name="[c2]"></a>ETH_UpdateDescriptor</STRONG> (Thumb, 160 bytes, Stack size 40 bytes, stm32f4xx_hal_eth.o(.text.ETH_UpdateDescriptor))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = ETH_UpdateDescriptor &rArr; HAL_ETH_RxAllocateCallback
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_RxAllocateCallback
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_ReadData
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_4
+</UL>
+
+<P><STRONG><a name="[ba]"></a>ETH_FlushTransmitFIFO</STRONG> (Thumb, 38 bytes, Stack size 24 bytes, stm32f4xx_hal_eth.o(.text.ETH_FlushTransmitFIFO), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[bb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_2
+</UL>
+
+<P><STRONG><a name="[bb]"></a>OUTLINED_FUNCTION_1</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, stm32f4xx_hal_eth.o(.text.OUTLINED_FUNCTION_1), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[c1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Delay
+</UL>
+<BR>[Called By]<UL><LI><a href="#[ba]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_FlushTransmitFIFO
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_SetDMAConfig
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ETH_SetMACConfig
+</UL>
+
+<P><STRONG><a name="[eb]"></a>ETH_Prepare_Tx_Descriptors</STRONG> (Thumb, 348 bytes, Stack size 36 bytes, stm32f4xx_hal_eth.o(.text.ETH_Prepare_Tx_Descriptors))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = ETH_Prepare_Tx_Descriptors
+</UL>
+<BR>[Called By]<UL><LI><a href="#[ea]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_Transmit
+</UL>
+
+<P><STRONG><a name="[f0]"></a>FLASH_Program_Byte</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, stm32f4xx_hal_flash.o(.text.FLASH_Program_Byte))
+<BR><BR>[Called By]<UL><LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Program
+</UL>
+
+<P><STRONG><a name="[f1]"></a>FLASH_Program_HalfWord</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, stm32f4xx_hal_flash.o(.text.FLASH_Program_HalfWord))
+<BR><BR>[Called By]<UL><LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Program
+</UL>
+
+<P><STRONG><a name="[f2]"></a>FLASH_Program_Word</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, stm32f4xx_hal_flash.o(.text.FLASH_Program_Word))
+<BR><BR>[Called By]<UL><LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Program
+</UL>
+
+<P><STRONG><a name="[f3]"></a>FLASH_Program_DoubleWord</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, stm32f4xx_hal_flash.o(.text.FLASH_Program_DoubleWord))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = FLASH_Program_DoubleWord
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Program
+</UL>
+
+<P><STRONG><a name="[c6]"></a>FLASH_SetErrorCode</STRONG> (Thumb, 128 bytes, Stack size 0 bytes, stm32f4xx_hal_flash.o(.text.FLASH_SetErrorCode))
+<BR><BR>[Called By]<UL><LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_WaitForLastOperation
+</UL>
+
+<P><STRONG><a name="[ec]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, stm32f4xx_hal_flash_ex.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = OUTLINED_FUNCTION_0 &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FLASH_WaitForLastOperation
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASHEx_Erase
+</UL>
+
+<P><STRONG><a name="[ed]"></a>FLASH_MassErase</STRONG> (Thumb, 48 bytes, Stack size 0 bytes, stm32f4xx_hal_flash_ex.o(.text.FLASH_MassErase))
+<BR><BR>[Called By]<UL><LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASHEx_Erase
+</UL>
+
+<P><STRONG><a name="[103]"></a>OUTLINED_FUNCTION_2</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_rcc.o(.text.OUTLINED_FUNCTION_2))
+<BR><BR>[Called By]<UL><LI><a href="#[102]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_OscConfig
+</UL>
+
+<P><STRONG><a name="[ff]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, stm32f4xx_hal_rcc.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_ClockConfig
+</UL>
+
+<P><STRONG><a name="[101]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, stm32f4xx_hal_rcc_ex.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = OUTLINED_FUNCTION_0 &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
+</UL>
+<BR>[Called By]<UL><LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_RCC_DeInit
+</UL>
+
+<P><STRONG><a name="[df]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, netdev.o(.text.OUTLINED_FUNCTION_0), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_MspInit
+</UL>
+
+<P><STRONG><a name="[e0]"></a>OUTLINED_FUNCTION_1</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, netdev.o(.text.OUTLINED_FUNCTION_1), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_MspInit
+</UL>
+
+<P><STRONG><a name="[70]"></a>ETH_PHY_IO_Init</STRONG> (Thumb, 12 bytes, Stack size 8 bytes, netdev.o(.text.ETH_PHY_IO_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = ETH_PHY_IO_Init &rArr; HAL_ETH_SetMDIOClockRange
+</UL>
+<BR>[Calls]<UL><LI><a href="#[bc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_SetMDIOClockRange
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> netdev.o(.data.lan8742IOCtx)
+</UL>
+<P><STRONG><a name="[71]"></a>ETH_PHY_IO_DeInit</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, netdev.o(.text.ETH_PHY_IO_DeInit))
+<BR>[Address Reference Count : 1]<UL><LI> netdev.o(.data.lan8742IOCtx)
+</UL>
+<P><STRONG><a name="[72]"></a>ETH_PHY_IO_WriteReg</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, netdev.o(.text.ETH_PHY_IO_WriteReg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = ETH_PHY_IO_WriteReg &rArr; HAL_ETH_WritePHYRegister &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_WritePHYRegister
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> netdev.o(.data.lan8742IOCtx)
+</UL>
+<P><STRONG><a name="[73]"></a>ETH_PHY_IO_ReadReg</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, netdev.o(.text.ETH_PHY_IO_ReadReg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = ETH_PHY_IO_ReadReg &rArr; HAL_ETH_ReadPHYRegister &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_ETH_ReadPHYRegister
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> netdev.o(.data.lan8742IOCtx)
+</UL>
+<P><STRONG><a name="[74]"></a>ETH_PHY_IO_GetTick</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, netdev.o(.text.ETH_PHY_IO_GetTick))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = ETH_PHY_IO_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> netdev.o(.data.lan8742IOCtx)
+</UL>
+<P><STRONG><a name="[105]"></a>OUTLINED_FUNCTION_3</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, lan8742.o(.text.OUTLINED_FUNCTION_3), UNUSED)
+<BR><BR>[Called By]<UL><LI><a href="#[104]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LAN8742_GetLinkState
+</UL>
+
+<P><STRONG><a name="[fc]"></a>OUTLINED_FUNCTION_1</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, main.o(.text.OUTLINED_FUNCTION_1))
+<BR><BR>[Called By]<UL><LI><a href="#[f7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspInit
+</UL>
+
+<P><STRONG><a name="[fd]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, main.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[f7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_MspInit
+</UL>
+
+<P><STRONG><a name="[12a]"></a>SharedParamsValidateBuffer</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, shared_params.o(.text.SharedParamsValidateBuffer))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = SharedParamsValidateBuffer
+</UL>
+<BR>[Calls]<UL><LI><a href="#[12d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsCalculateChecksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[12c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsReadByIndex
+<LI><a href="#[129]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsInit
+</UL>
+
+<P><STRONG><a name="[12b]"></a>SharedParamsWriteChecksum</STRONG> (Thumb, 12 bytes, Stack size 8 bytes, shared_params.o(.text.SharedParamsWriteChecksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = SharedParamsWriteChecksum
+</UL>
+<BR>[Calls]<UL><LI><a href="#[12d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsCalculateChecksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[129]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsInit
+</UL>
+
+<P><STRONG><a name="[12d]"></a>SharedParamsCalculateChecksum</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, shared_params.o(.text.SharedParamsCalculateChecksum))
+<BR><BR>[Called By]<UL><LI><a href="#[12b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsWriteChecksum
+<LI><a href="#[12a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SharedParamsValidateBuffer
+</UL>
+
+<P><STRONG><a name="[9c]"></a>ComTimeoutReset</STRONG> (Thumb, 12 bytes, Stack size 8 bytes, com.o(.text.ComTimeoutReset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = ComTimeoutReset &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTransmitPacket
+<LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComFree
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_0
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComInit
+</UL>
+
+<P><STRONG><a name="[a2]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, com.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = OUTLINED_FUNCTION_0 &rArr; ComTimeoutReset &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTimeoutReset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ComTask
+</UL>
+
+<P><STRONG><a name="[13b]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, xcp.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;XcpPacketReceived
+</UL>
+
+<P><STRONG><a name="[ce]"></a>FlashGetSector</STRONG> (Thumb, 48 bytes, Stack size 24 bytes, flash.o(.text.FlashGetSector))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FlashGetSector
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+</UL>
+<BR>[Called By]<UL><LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+<LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWrite
+</UL>
+
+<P><STRONG><a name="[c7]"></a>FlashAddToBlock</STRONG> (Thumb, 128 bytes, Stack size 32 bytes, flash.o(.text.FlashAddToBlock))
+<BR><BR>[Stack]<UL><LI>Max Depth = 128<LI>Call Chain = FlashAddToBlock &rArr; FlashSwitchBlock &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[c9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashSwitchBlock
+<LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashInitBlock
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWrite
+</UL>
+
+<P><STRONG><a name="[c8]"></a>FlashInitBlock</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, flash.o(.text.FlashInitBlock))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FlashInitBlock &rArr; CpuMemCopy
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CpuMemCopy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashSwitchBlock
+<LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashAddToBlock
+</UL>
+
+<P><STRONG><a name="[c9]"></a>FlashSwitchBlock</STRONG> (Thumb, 52 bytes, Stack size 16 bytes, flash.o(.text.FlashSwitchBlock))
+<BR><BR>[Stack]<UL><LI>Max Depth = 96<LI>Call Chain = FlashSwitchBlock &rArr; FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+<LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashInitBlock
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashAddToBlock
+</UL>
+
+<P><STRONG><a name="[cc]"></a>FlashEmptyCheck</STRONG> (Thumb, 52 bytes, Stack size 16 bytes, flash.o(.text.FlashEmptyCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = FlashEmptyCheck
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+</UL>
+<BR>[Called By]<UL><LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashErase
+<LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashWriteBlock
+</UL>
+
+<P><STRONG><a name="[cb]"></a>FlashWriteBlock</STRONG> (Thumb, 90 bytes, Stack size 24 bytes, flash.o(.text.FlashWriteBlock))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = FlashWriteBlock &rArr; HAL_FLASH_Program &rArr; FLASH_WaitForLastOperation &rArr; HAL_GetTick &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Lock
+<LI><a href="#[cf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Unlock
+<LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_FLASH_Program
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashEmptyCheck
+</UL>
+<BR>[Called By]<UL><LI><a href="#[ca]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashDone
+<LI><a href="#[c9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlashSwitchBlock
+</UL>
+
+<P><STRONG><a name="[128]"></a>Rs232TransmitByte</STRONG> (Thumb, 36 bytes, Stack size 16 bytes, rs232.o(.text.Rs232TransmitByte))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = Rs232TransmitByte &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CopService
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TimerGet
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Rs232TransmitPacket
+</UL>
+
+<P><STRONG><a name="[132]"></a>UsbReceiveByte</STRONG> (Thumb, 36 bytes, Stack size 16 bytes, usb.o(.text.UsbReceiveByte))
+<BR><BR>[Stack]<UL><LI>Max Depth = 264<LI>Call Chain = UsbReceiveByte &rArr; tud_vendor_n_read &rArr; tu_edpt_stream_read &rArr; tu_edpt_stream_read_xfer &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[134]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_read
+<LI><a href="#[133]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_vendor_n_available
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsbReceivePacket
+</UL>
+
+<P><STRONG><a name="[121]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, dhcpc.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = OUTLINED_FUNCTION_0 &rArr; timer_expired &rArr; clock_time &rArr; TimerGet
+</UL>
+<BR>[Calls]<UL><LI><a href="#[122]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;timer_expired
+</UL>
+<BR>[Called By]<UL><LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+</UL>
+
+<P><STRONG><a name="[167]"></a>parse_msg</STRONG> (Thumb, 144 bytes, Stack size 16 bytes, dhcpc.o(.text.parse_msg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = parse_msg &rArr; memcmp
+</UL>
+<BR>[Calls]<UL><LI><a href="#[176]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;memcmp
+</UL>
+<BR>[Called By]<UL><LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+</UL>
+
+<P><STRONG><a name="[168]"></a>send_request</STRONG> (Thumb, 68 bytes, Stack size 16 bytes, dhcpc.o(.text.send_request))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = send_request &rArr; create_msg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_send
+<LI><a href="#[147]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;create_msg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+</UL>
+
+<P><STRONG><a name="[147]"></a>create_msg</STRONG> (Thumb, 88 bytes, Stack size 16 bytes, dhcpc.o(.text.create_msg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = create_msg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[166]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dhcpc_appcall
+<LI><a href="#[168]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;send_request
+</UL>
+
+<P><STRONG><a name="[1a7]"></a>chksum</STRONG> (Thumb, 56 bytes, Stack size 16 bytes, uip.o(.text.chksum))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = chksum
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_tcpchksum
+<LI><a href="#[1a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_ipchksum
+</UL>
+
+<P><STRONG><a name="[1a3]"></a>uip_add_rcv_nxt</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, uip.o(.text.uip_add_rcv_nxt))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = uip_add_rcv_nxt &rArr; uip_add32
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_add32
+</UL>
+<BR>[Called By]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_process
+</UL>
+
+<P><STRONG><a name="[1a5]"></a>uip_arp_update</STRONG> (Thumb, 148 bytes, Stack size 20 bytes, uip_arp.o(.text.uip_arp_update))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = uip_arp_update
+</UL>
+<BR>[Called By]<UL><LI><a href="#[118]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;uip_arp_arpin
+</UL>
+
+<P><STRONG><a name="[1b6]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, vendor_device.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendord_open
+</UL>
+
+<P><STRONG><a name="[13f]"></a>_tu_fifo_peek</STRONG> (Thumb, 74 bytes, Stack size 16 bytes, tusb_fifo.o(.text._tu_fifo_peek))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = _tu_fifo_peek
+</UL>
+<BR>[Calls]<UL><LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[185]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read
+</UL>
+
+<P><STRONG><a name="[142]"></a>advance_index</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, tusb_fifo.o(.text.advance_index))
+<BR><BR>[Called By]<UL><LI><a href="#[157]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write
+<LI><a href="#[185]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read
+<LI><a href="#[143]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_write_n
+<LI><a href="#[141]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_read_n
+</UL>
+
+<P><STRONG><a name="[141]"></a>_tu_fifo_read_n</STRONG> (Thumb, 38 bytes, Stack size 24 bytes, tusb_fifo.o(.text._tu_fifo_read_n))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[140]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_peek_n
+<LI><a href="#[142]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;advance_index
+</UL>
+<BR>[Called By]<UL><LI><a href="#[16e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read_n_const_addr_full_words
+<LI><a href="#[17b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read_n
+</UL>
+
+<P><STRONG><a name="[140]"></a>_tu_fifo_peek_n</STRONG> (Thumb, 318 bytes, Stack size 48 bytes, tusb_fifo.o(.text._tu_fifo_peek_n))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[13c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_ff_pull_const_addr
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[141]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_read_n
+</UL>
+
+<P><STRONG><a name="[13c]"></a>_ff_pull_const_addr</STRONG> (Thumb, 40 bytes, Stack size 16 bytes, tusb_fifo.o(.text._ff_pull_const_addr))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[140]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_peek_n
+</UL>
+
+<P><STRONG><a name="[143]"></a>_tu_fifo_write_n</STRONG> (Thumb, 400 bytes, Stack size 48 bytes, tusb_fifo.o(.text._tu_fifo_write_n))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = _tu_fifo_write_n &rArr; _ff_push_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[13e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_ff_push_const_addr
+<LI><a href="#[142]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;advance_index
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[162]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write_n_const_addr_full_words
+<LI><a href="#[181]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_write_n
+</UL>
+
+<P><STRONG><a name="[13e]"></a>_ff_push_const_addr</STRONG> (Thumb, 34 bytes, Stack size 16 bytes, tusb_fifo.o(.text._ff_push_const_addr))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = _ff_push_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[143]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tu_fifo_write_n
+</UL>
+
+<P><STRONG><a name="[194]"></a>usbd_reset</STRONG> (Thumb, 14 bytes, Stack size 8 bytes, usbd.o(.text.usbd_reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = usbd_reset &rArr; configuration_reset
+</UL>
+<BR>[Calls]<UL><LI><a href="#[1a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_reset
+<LI><a href="#[145]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;configuration_reset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[198]"></a>OUTLINED_FUNCTION_5</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_5))
+<BR><BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[171]"></a>invoke_class_control</STRONG> (Thumb, 28 bytes, Stack size 16 bytes, usbd.o(.text.invoke_class_control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = invoke_class_control
+</UL>
+<BR>[Calls]<UL><LI><a href="#[172]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_set_complete_callback
+</UL>
+<BR>[Called By]<UL><LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[145]"></a>configuration_reset</STRONG> (Thumb, 100 bytes, Stack size 24 bytes, usbd.o(.text.configuration_reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = configuration_reset
+</UL>
+<BR>[Calls]<UL><LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+<LI><a href="#[146]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memset4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[194]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_reset
+<LI><a href="#[136]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_task_ext
+</UL>
+
+<P><STRONG><a name="[156]"></a>OUTLINED_FUNCTION_7</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_7))
+<BR><BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+</UL>
+
+<P><STRONG><a name="[158]"></a>OUTLINED_FUNCTION_6</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_6))
+<BR><BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+</UL>
+
+<P><STRONG><a name="[159]"></a>OUTLINED_FUNCTION_3</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_3))
+<BR><BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+</UL>
+
+<P><STRONG><a name="[125]"></a>OUTLINED_FUNCTION_4</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_4))
+<BR><BR>[Calls]<UL><LI><a href="#[126]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_event_hook_cb
+</UL>
+<BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+</UL>
+
+<P><STRONG><a name="[15a]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+<LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+</UL>
+
+<P><STRONG><a name="[1ac]"></a>OUTLINED_FUNCTION_8</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_8))
+<BR><BR>[Called By]<UL><LI><a href="#[17f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_release
+<LI><a href="#[17e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_claim
+</UL>
+
+<P><STRONG><a name="[1b3]"></a>OUTLINED_FUNCTION_2</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_2))
+<BR><BR>[Called By]<UL><LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+</UL>
+
+<P><STRONG><a name="[1af]"></a>OUTLINED_FUNCTION_1</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, usbd.o(.text.OUTLINED_FUNCTION_1))
+<BR><BR>[Called By]<UL><LI><a href="#[199]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_clear_stall
+</UL>
+
+<P><STRONG><a name="[177]"></a>status_stage_xact</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, usbd_control.o(.text.status_stage_xact))
+<BR><BR>[Stack]<UL><LI>Max Depth = 208<LI>Call Chain = status_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+</UL>
+<BR>[Called By]<UL><LI><a href="#[188]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_control_xfer
+<LI><a href="#[187]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_control_status
+<LI><a href="#[197]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_xfer_cb
+</UL>
+
+<P><STRONG><a name="[148]"></a>data_stage_xact</STRONG> (Thumb, 84 bytes, Stack size 24 bytes, usbd_control.o(.text.data_stage_xact))
+<BR><BR>[Stack]<UL><LI>Max Depth = 232<LI>Call Chain = data_stage_xact &rArr; usbd_edpt_xfer &rArr; dcd_edpt_xfer &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[149]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_edpt_xfer
+<LI><a href="#[13d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memcpy
+</UL>
+<BR>[Called By]<UL><LI><a href="#[188]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tud_control_xfer
+<LI><a href="#[197]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_control_xfer_cb
+</UL>
+
+<P><STRONG><a name="[123]"></a>OUTLINED_FUNCTION_3</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.OUTLINED_FUNCTION_3))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = OUTLINED_FUNCTION_3 &rArr; usbd_spin_lock
+</UL>
+<BR>[Calls]<UL><LI><a href="#[124]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usbd_spin_lock
+</UL>
+<BR>[Called By]<UL><LI><a href="#[152]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_xfer
+</UL>
+
+<P><STRONG><a name="[153]"></a>OUTLINED_FUNCTION_2</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.OUTLINED_FUNCTION_2))
+<BR><BR>[Called By]<UL><LI><a href="#[152]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_xfer
+</UL>
+
+<P><STRONG><a name="[154]"></a>edpt_schedule_packets</STRONG> (Thumb, 200 bytes, Stack size 32 bytes, dcd_dwc2.o(.text.edpt_schedule_packets))
+<BR><BR>[Stack]<UL><LI>Max Depth = 168<LI>Call Chain = edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[16d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;epin_write_tx_fifo
+</UL>
+<BR>[Called By]<UL><LI><a href="#[164]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;handle_ep_irq
+<LI><a href="#[152]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_xfer
+</UL>
+
+<P><STRONG><a name="[14e]"></a>dfifo_alloc</STRONG> (Thumb, 160 bytes, Stack size 16 bytes, dcd_dwc2.o(.text.dfifo_alloc))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = dfifo_alloc
+</UL>
+<BR>[Called By]<UL><LI><a href="#[14b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_device_init
+<LI><a href="#[14d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_open
+</UL>
+
+<P><STRONG><a name="[14f]"></a>edpt_activate</STRONG> (Thumb, 156 bytes, Stack size 24 bytes, dcd_dwc2.o(.text.edpt_activate))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = edpt_activate
+</UL>
+<BR>[Called By]<UL><LI><a href="#[14d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_open
+</UL>
+
+<P><STRONG><a name="[14b]"></a>dfifo_device_init</STRONG> (Thumb, 60 bytes, Stack size 8 bytes, dcd_dwc2.o(.text.dfifo_device_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = dfifo_device_init &rArr; dfifo_alloc
+</UL>
+<BR>[Calls]<UL><LI><a href="#[14e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_alloc
+</UL>
+<BR>[Called By]<UL><LI><a href="#[14a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_close_all
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[151]"></a>edpt_disable</STRONG> (Thumb, 192 bytes, Stack size 16 bytes, dcd_dwc2.o(.text.edpt_disable))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = edpt_disable
+</UL>
+<BR>[Called By]<UL><LI><a href="#[164]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;handle_ep_irq
+<LI><a href="#[150]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_edpt_stall
+<LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[16d]"></a>epin_write_tx_fifo</STRONG> (Thumb, 136 bytes, Stack size 48 bytes, dcd_dwc2.o(.text.epin_write_tx_fifo))
+<BR><BR>[Stack]<UL><LI>Max Depth = 136<LI>Call Chain = epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[16f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dfifo_write_packet
+<LI><a href="#[16e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tu_fifo_read_n_const_addr_full_words
+</UL>
+<BR>[Called By]<UL><LI><a href="#[164]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;handle_ep_irq
+<LI><a href="#[154]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_schedule_packets
+</UL>
+
+<P><STRONG><a name="[160]"></a>OUTLINED_FUNCTION_4</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.OUTLINED_FUNCTION_4))
+<BR><BR>[Called By]<UL><LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[161]"></a>OUTLINED_FUNCTION_0</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.OUTLINED_FUNCTION_0))
+<BR><BR>[Called By]<UL><LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[164]"></a>handle_ep_irq</STRONG> (Thumb, 340 bytes, Stack size 56 bytes, dcd_dwc2.o(.text.handle_ep_irq))
+<BR><BR>[Stack]<UL><LI>Max Depth = 224<LI>Call Chain = handle_ep_irq &rArr; edpt_schedule_packets &rArr; epin_write_tx_fifo &rArr; tu_fifo_read_n_const_addr_full_words &rArr; _tu_fifo_read_n &rArr; _tu_fifo_peek_n &rArr; _ff_pull_const_addr
+</UL>
+<BR>[Calls]<UL><LI><a href="#[170]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;OUTLINED_FUNCTION_1
+<LI><a href="#[16d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;epin_write_tx_fifo
+<LI><a href="#[151]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_disable
+<LI><a href="#[154]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;edpt_schedule_packets
+<LI><a href="#[155]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_event_handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[135]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dcd_int_handler
+</UL>
+
+<P><STRONG><a name="[170]"></a>OUTLINED_FUNCTION_1</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, dcd_dwc2.o(.text.OUTLINED_FUNCTION_1))
+<BR><BR>[Called By]<UL><LI><a href="#[164]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;handle_ep_irq
+</UL>
+
+<P><STRONG><a name="[16b]"></a>reset_core</STRONG> (Thumb, 68 bytes, Stack size 0 bytes, dwc2_common.o(.text.reset_core))
+<BR><BR>[Calls]<UL><LI><a href="#[16b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;reset_core
+</UL>
+<BR>[Called By]<UL><LI><a href="#[16b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;reset_core
+<LI><a href="#[15d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dwc2_core_init
+</UL>
+
+<P><STRONG><a name="[16c]"></a>dwc2_phy_update</STRONG> (Thumb, 132 bytes, Stack size 0 bytes, dwc2_common.o(.text.dwc2_phy_update))
+<BR><BR>[Called By]<UL><LI><a href="#[15d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;dwc2_core_init
+</UL>
+<P>
+<H3>
+Undefined Global Symbols
+</H3><HR></body></html>

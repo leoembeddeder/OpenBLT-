@@ -1,0 +1,5 @@
+D:/USB-PCAN-FD/openblt/Target/Source/backdoor.c:124:6:BackDoorCheck	4
+D:/USB-PCAN-FD/openblt/Target/Source/backdoor.c:186:6:BackDoorSetExtension	1
+D:/USB-PCAN-FD/openblt/Target/Source/backdoor.c:199:12:BackDoorGetExtension	1
+D:/USB-PCAN-FD/openblt/Target/Source/backdoor.c:214:6:BackDoorRestartTimer	2
+D:/USB-PCAN-FD/openblt/Target/Source/backdoor.c:85:6:BackDoorInit	1
